@@ -1,0 +1,1001 @@
+application_id,role,sourcing_channel,work_mode,applied_date,days_in_funnel,channel_cost_inr,salary_offered_lpa,final_stage,salary_missing_flag,is_hired
+APP_1000,Product Analyst,Referral,Hybrid,2026-02-19,15,316,24.9,Screened,False,0
+APP_1001,HR / Talent Lead,Job Board,Remote,2026-01-11,15,1594,8.1,Applied,False,0
+APP_1002,Software Engineer,Cold Outreach,Hybrid,2026-04-05,4,407,21.5,Screened,False,0
+APP_1003,Founder's Office,Naukri,Remote,2026-06-05,39,1037,13.6,Rejected,False,0
+APP_1004,Software Engineer,LinkedIn,On-site,2026-03-11,40,1257,6.2,Offer,False,0
+APP_1005,Founder's Office,LinkedIn,Hybrid,2026-06-18,4,1343,14.9,Hired,False,1
+APP_1006,Founder's Office,LinkedIn,On-site,2026-01-16,38,1192,11.2,Screened,False,0
+APP_1007,Founder's Office,Job Board,Remote,2026-03-09,28,1572,24.0,Hired,False,1
+APP_1008,Product Analyst,Naukri,On-site,2026-04-09,13,878,13.4,Applied,False,0
+APP_1009,HR / Talent Lead,Cold Outreach,Remote,2026-02-17,10,309,24.2,Screened,False,0
+APP_1010,Growth Manager,LinkedIn,Remote,2026-03-05,42,1347,6.0,Offer,False,0
+APP_1011,Founder's Office,Job Board,Remote,2026-03-31,24,1616,12.8,Applied,False,0
+APP_1012,Software Engineer,Cold Outreach,Hybrid,2026-03-17,22,378,11.3,Rejected,False,0
+APP_1013,Growth Manager,LinkedIn,Hybrid,2026-05-19,10,1201,11.1,Screened,False,0
+APP_1014,Growth Manager,LinkedIn,On-site,2026-04-11,31,1205,7.5,Offer,False,0
+APP_1015,Founder's Office,LinkedIn,Remote,2026-03-30,42,1146,10.1,Interview,False,0
+APP_1016,Growth Manager,Referral,Remote,2026-01-18,28,480,18.2,Interview,False,0
+APP_1017,Software Engineer,Naukri,Hybrid,2026-01-19,32,863,12.4,Applied,False,0
+APP_1018,Growth Manager,Referral,Remote,2026-02-24,19,545,15.2,Applied,False,0
+APP_1019,Software Engineer,LinkedIn,Hybrid,2026-04-12,22,1343,14.3,Rejected,False,0
+APP_1020,Founder's Office,Naukri,On-site,2026-04-28,18,1049,25.3,Screened,False,0
+APP_1021,HR / Talent Lead,LinkedIn,On-site,2026-06-03,9,1265,25.9,Rejected,False,0
+APP_1022,Growth Manager,LinkedIn,On-site,2026-05-14,18,1163,16.8,Rejected,False,0
+APP_1023,HR / Talent Lead,Referral,Hybrid,2026-01-04,29,386,13.3,Screened,False,0
+APP_1024,Software Engineer,Referral,Remote,2026-04-18,25,516,8.3,Screened,False,0
+APP_1025,Growth Manager,Cold Outreach,Remote,2026-04-25,26,433,27.0,Offer,False,0
+APP_1026,Product Analyst,LinkedIn,Hybrid,2026-01-29,11,1106,7.3,Rejected,False,0
+APP_1027,HR / Talent Lead,Naukri,On-site,2026-02-28,37,821,12.5,Rejected,False,0
+APP_1028,Growth Manager,Naukri,Remote,2026-05-05,22,880,12.6,Interview,False,0
+APP_1029,HR / Talent Lead,LinkedIn,Remote,2026-04-08,39,1309,13.0,Hired,False,1
+APP_1030,Growth Manager,Naukri,Remote,2026-01-17,44,1040,9.6,Applied,False,0
+APP_1031,Founder's Office,LinkedIn,Hybrid,2026-04-17,19,1268,23.2,Rejected,False,0
+APP_1032,HR / Talent Lead,LinkedIn,On-site,2026-02-12,33,1173,8.7,Rejected,False,0
+APP_1033,Product Analyst,Job Board,Hybrid,2026-03-21,10,1537,20.0,Applied,False,0
+APP_1034,Product Analyst,Job Board,Remote,2026-06-11,17,1584,8.7,Screened,False,0
+APP_1035,Software Engineer,Cold Outreach,On-site,2026-01-08,33,334,7.6,Applied,False,0
+APP_1036,Growth Manager,Referral,Hybrid,2026-05-21,32,539,26.0,Screened,False,0
+APP_1037,HR / Talent Lead,LinkedIn,Remote,2026-04-16,22,1224,10.2,Rejected,False,0
+APP_1038,Software Engineer,Naukri,Remote,2026-01-08,41,849,24.1,Screened,False,0
+APP_1039,HR / Talent Lead,Referral,Remote,2026-04-06,14,529,18.0,Applied,False,0
+APP_1040,Growth Manager,LinkedIn,Remote,2026-04-04,19,1318,7.7,Screened,False,0
+APP_1041,Product Analyst,Referral,On-site,2026-03-06,44,351,27.0,Rejected,False,0
+APP_1042,Founder's Office,LinkedIn,Hybrid,2026-06-20,32,1260,11.4,Offer,False,0
+APP_1043,Product Analyst,Job Board,On-site,2026-02-08,31,1400,24.9,Interview,False,0
+APP_1044,Software Engineer,LinkedIn,Remote,2026-03-22,21,1335,9.7,Applied,False,0
+APP_1045,Founder's Office,Naukri,Remote,2026-03-25,13,980,24.8,Rejected,False,0
+APP_1046,Software Engineer,Referral,Hybrid,2026-03-29,36,487,6.3,Rejected,False,0
+APP_1047,Growth Manager,Naukri,Remote,2026-03-27,9,961,17.3,Screened,False,0
+APP_1048,Founder's Office,Naukri,Hybrid,2026-04-03,36,803,22.9,Applied,False,0
+APP_1049,Founder's Office,LinkedIn,On-site,2026-03-27,22,1244,26.6,Applied,False,0
+APP_1050,Growth Manager,Job Board,Hybrid,2026-02-13,40,1531,26.0,Applied,False,0
+APP_1051,Product Analyst,Cold Outreach,Hybrid,2026-05-17,26,370,24.0,Interview,False,0
+APP_1052,Growth Manager,Job Board,Remote,2026-06-14,12,1645,25.5,Rejected,False,0
+APP_1053,HR / Talent Lead,Job Board,Remote,2026-03-15,34,1617,10.4,Interview,False,0
+APP_1054,Growth Manager,Naukri,Remote,2026-02-05,17,803,12.3,Rejected,False,0
+APP_1055,Growth Manager,Job Board,Hybrid,2026-04-11,39,1400,12.4,Interview,False,0
+APP_1056,HR / Talent Lead,LinkedIn,Remote,2026-06-05,22,1170,14.3,Hired,False,1
+APP_1057,Software Engineer,LinkedIn,Remote,2026-06-19,5,1321,14.7,Hired,False,1
+APP_1058,Software Engineer,LinkedIn,Hybrid,2026-06-20,39,1277,18.0,Applied,False,0
+APP_1059,Growth Manager,Referral,Remote,2026-06-19,42,500,,Screened,True,0
+APP_1060,HR / Talent Lead,Referral,Remote,2026-04-14,10,488,21.2,Offer,False,0
+APP_1061,HR / Talent Lead,LinkedIn,Remote,2026-03-07,42,1134,9.7,Applied,False,0
+APP_1062,Product Analyst,Cold Outreach,On-site,2026-02-24,25,207,12.8,Screened,False,0
+APP_1063,Software Engineer,Referral,Hybrid,2026-06-25,42,451,17.1,Interview,False,0
+APP_1064,Founder's Office,LinkedIn,Hybrid,2026-04-01,13,1310,23.5,Rejected,False,0
+APP_1065,Software Engineer,Naukri,Remote,2026-01-22,10,835,22.3,Interview,False,0
+APP_1066,Software Engineer,LinkedIn,On-site,2026-04-11,31,1277,20.2,Rejected,False,0
+APP_1067,Product Analyst,Cold Outreach,Hybrid,2026-06-04,32,443,9.4,Interview,False,0
+APP_1068,Founder's Office,LinkedIn,Remote,2026-05-01,12,1222,18.0,Hired,False,1
+APP_1069,Product Analyst,Job Board,On-site,2026-04-03,41,1442,7.9,Interview,False,0
+APP_1070,Founder's Office,Cold Outreach,Remote,2026-04-18,30,226,14.3,Rejected,False,0
+APP_1071,Growth Manager,LinkedIn,Hybrid,2026-05-21,38,1131,15.1,Interview,False,0
+APP_1072,Founder's Office,LinkedIn,Hybrid,2026-06-22,15,1177,6.9,Offer,False,0
+APP_1073,Product Analyst,Cold Outreach,Remote,2026-01-10,34,320,12.0,Offer,False,0
+APP_1074,Software Engineer,Cold Outreach,On-site,2026-01-09,38,345,27.0,Interview,False,0
+APP_1075,Founder's Office,Cold Outreach,Hybrid,2026-06-04,39,355,27.0,Applied,False,0
+APP_1076,Founder's Office,Cold Outreach,Hybrid,2026-02-03,28,356,,Applied,True,0
+APP_1077,HR / Talent Lead,LinkedIn,Remote,2026-05-09,24,1115,6.9,Applied,False,0
+APP_1078,Software Engineer,Referral,Remote,2026-06-09,6,398,9.9,Rejected,False,0
+APP_1079,Growth Manager,LinkedIn,Remote,2026-03-30,33,1146,14.6,Screened,False,0
+APP_1080,Product Analyst,Job Board,Hybrid,2026-04-03,20,1586,26.9,Screened,False,0
+APP_1081,Growth Manager,Naukri,Remote,2026-03-12,40,830,9.1,Hired,False,1
+APP_1082,Software Engineer,Referral,Hybrid,2026-03-08,26,303,22.8,Screened,False,0
+APP_1083,Founder's Office,LinkedIn,Hybrid,2026-05-28,25,1264,8.4,Interview,False,0
+APP_1084,Founder's Office,Referral,Remote,2026-04-27,24,316,27.6,Applied,False,0
+APP_1085,Software Engineer,Referral,Hybrid,2026-04-04,4,338,14.4,Rejected,False,0
+APP_1086,Founder's Office,Cold Outreach,Remote,2026-06-12,33,247,23.1,Rejected,False,0
+APP_1087,Founder's Office,Naukri,On-site,2026-04-09,13,973,13.5,Rejected,False,0
+APP_1088,Founder's Office,Job Board,Hybrid,2026-04-23,30,1617,19.8,Interview,False,0
+APP_1089,Product Analyst,Referral,Remote,2026-04-13,34,475,10.2,Hired,False,1
+APP_1090,Product Analyst,LinkedIn,Remote,2026-04-01,7,1138,9.2,Applied,False,0
+APP_1091,HR / Talent Lead,Cold Outreach,Remote,2026-03-31,40,432,26.6,Applied,False,0
+APP_1092,Growth Manager,Cold Outreach,Hybrid,2026-01-17,12,331,26.2,Applied,False,0
+APP_1093,Software Engineer,Naukri,Hybrid,2026-01-18,42,829,25.5,Interview,False,0
+APP_1094,Software Engineer,Cold Outreach,Hybrid,2026-06-22,26,357,19.8,Interview,False,0
+APP_1095,Software Engineer,Referral,Remote,2026-04-26,37,321,23.8,Interview,False,0
+APP_1096,HR / Talent Lead,Naukri,Remote,2026-04-03,25,1002,,Applied,True,0
+APP_1097,Product Analyst,Referral,Remote,2026-04-01,19,365,13.4,Interview,False,0
+APP_1098,HR / Talent Lead,LinkedIn,Hybrid,2026-03-23,3,1207,12.9,Hired,False,1
+APP_1099,Software Engineer,LinkedIn,On-site,2026-03-09,33,1111,20.0,Interview,False,0
+APP_1100,Growth Manager,LinkedIn,Remote,2026-04-24,33,1321,13.8,Hired,False,1
+APP_1101,Founder's Office,Naukri,Remote,2026-01-01,44,835,,Screened,True,0
+APP_1102,Product Analyst,Referral,Hybrid,2026-02-27,44,317,19.1,Rejected,False,0
+APP_1103,Product Analyst,Naukri,On-site,2026-06-03,36,889,23.9,Interview,False,0
+APP_1104,Founder's Office,Job Board,Hybrid,2026-04-19,11,1580,14.4,Screened,False,0
+APP_1105,Product Analyst,LinkedIn,On-site,2026-05-28,24,1298,8.9,Screened,False,0
+APP_1106,Software Engineer,Referral,Remote,2026-04-26,15,300,10.3,Offer,False,0
+APP_1107,Software Engineer,Cold Outreach,Remote,2026-03-28,27,326,11.2,Rejected,False,0
+APP_1108,HR / Talent Lead,LinkedIn,On-site,2026-01-10,20,1285,12.6,Interview,False,0
+APP_1109,Software Engineer,LinkedIn,Hybrid,2026-02-28,14,1189,20.1,Screened,False,0
+APP_1110,Growth Manager,LinkedIn,Remote,2026-02-10,42,1186,19.2,Rejected,False,0
+APP_1111,HR / Talent Lead,LinkedIn,Hybrid,2026-04-15,19,1189,21.3,Offer,False,0
+APP_1112,Growth Manager,Job Board,On-site,2026-05-13,17,1636,14.0,Interview,False,0
+APP_1113,Founder's Office,Cold Outreach,Hybrid,2026-05-02,44,333,24.1,Interview,False,0
+APP_1114,Growth Manager,Naukri,Hybrid,2026-05-25,17,869,10.5,Screened,False,0
+APP_1115,Founder's Office,Job Board,Remote,2026-01-22,17,1443,16.3,Offer,False,0
+APP_1116,Founder's Office,Cold Outreach,Hybrid,2026-04-08,41,399,23.6,Screened,False,0
+APP_1117,Growth Manager,LinkedIn,Hybrid,2026-06-18,15,1251,10.0,Rejected,False,0
+APP_1118,HR / Talent Lead,Job Board,On-site,2026-03-09,19,1485,8.4,Interview,False,0
+APP_1119,Software Engineer,Naukri,On-site,2026-05-19,34,818,25.4,Interview,False,0
+APP_1120,Software Engineer,Cold Outreach,On-site,2026-02-25,11,300,13.5,Interview,False,0
+APP_1121,Founder's Office,Job Board,Remote,2026-06-28,42,1545,21.0,Rejected,False,0
+APP_1122,Founder's Office,Referral,Hybrid,2026-05-29,22,394,6.6,Rejected,False,0
+APP_1123,HR / Talent Lead,LinkedIn,Hybrid,2026-04-09,28,1200,21.2,Interview,False,0
+APP_1124,Product Analyst,LinkedIn,Hybrid,2026-03-17,29,1129,13.0,Hired,False,1
+APP_1125,Growth Manager,Referral,Hybrid,2026-01-26,23,548,7.2,Interview,False,0
+APP_1126,Founder's Office,Cold Outreach,On-site,2026-04-25,20,369,19.4,Interview,False,0
+APP_1127,Software Engineer,Job Board,Hybrid,2026-05-27,15,1432,11.3,Applied,False,0
+APP_1128,HR / Talent Lead,LinkedIn,Hybrid,2026-04-19,18,1301,14.5,Interview,False,0
+APP_1129,Growth Manager,Naukri,Remote,2026-02-16,11,1028,7.8,Screened,False,0
+APP_1130,HR / Talent Lead,Referral,Remote,2026-03-12,14,311,9.2,Rejected,False,0
+APP_1131,Growth Manager,LinkedIn,Hybrid,2026-06-03,40,1217,12.6,Screened,False,0
+APP_1132,Growth Manager,LinkedIn,Hybrid,2026-02-09,21,1193,8.0,Rejected,False,0
+APP_1133,Founder's Office,Referral,Remote,2026-05-13,9,454,26.0,Interview,False,0
+APP_1134,HR / Talent Lead,Job Board,Remote,2026-05-29,37,1566,6.1,Offer,False,0
+APP_1135,HR / Talent Lead,Referral,Hybrid,2026-05-12,20,436,16.6,Interview,False,0
+APP_1136,Software Engineer,Naukri,Remote,2026-01-23,18,1045,,Applied,True,0
+APP_1137,Software Engineer,Cold Outreach,Remote,2026-04-16,41,348,12.8,Screened,False,0
+APP_1138,Founder's Office,Referral,Remote,2026-03-25,6,375,26.4,Applied,False,0
+APP_1139,Founder's Office,Job Board,Remote,2026-05-23,27,1646,,Offer,True,0
+APP_1140,Product Analyst,Job Board,Remote,2026-04-26,34,1428,27.2,Interview,False,0
+APP_1141,Software Engineer,LinkedIn,Remote,2026-04-19,42,1260,10.5,Hired,False,1
+APP_1142,Founder's Office,Referral,Remote,2026-05-16,15,534,22.3,Screened,False,0
+APP_1143,HR / Talent Lead,Referral,On-site,2026-02-10,19,489,18.0,Applied,False,0
+APP_1144,Founder's Office,LinkedIn,Hybrid,2026-04-22,39,1216,25.5,Interview,False,0
+APP_1145,HR / Talent Lead,LinkedIn,Hybrid,2026-05-27,8,1114,18.2,Rejected,False,0
+APP_1146,HR / Talent Lead,Naukri,Remote,2026-04-22,21,801,17.8,Hired,False,1
+APP_1147,Product Analyst,Naukri,Remote,2026-04-13,15,979,10.3,Interview,False,0
+APP_1148,Software Engineer,LinkedIn,Hybrid,2026-02-15,28,1330,9.7,Interview,False,0
+APP_1149,Founder's Office,LinkedIn,Remote,2026-06-05,16,1216,26.2,Applied,False,0
+APP_1150,HR / Talent Lead,Job Board,Hybrid,2026-03-09,33,1571,13.2,Rejected,False,0
+APP_1151,Founder's Office,LinkedIn,Hybrid,2026-05-02,6,1281,14.2,Offer,False,0
+APP_1152,Growth Manager,LinkedIn,Hybrid,2026-01-15,41,1117,22.7,Screened,False,0
+APP_1153,Product Analyst,Referral,Remote,2026-06-14,10,302,13.5,Interview,False,0
+APP_1154,Growth Manager,Job Board,Remote,2026-05-09,27,1534,26.9,Applied,False,0
+APP_1155,Founder's Office,LinkedIn,Hybrid,2026-04-21,15,1270,22.2,Rejected,False,0
+APP_1156,Founder's Office,Naukri,Remote,2026-01-24,34,1009,19.1,Applied,False,0
+APP_1157,Software Engineer,Cold Outreach,Hybrid,2026-01-27,40,435,25.4,Offer,False,0
+APP_1158,HR / Talent Lead,LinkedIn,Hybrid,2026-02-09,40,1265,7.1,Screened,False,0
+APP_1159,HR / Talent Lead,Cold Outreach,On-site,2026-06-13,30,364,11.7,Hired,False,1
+APP_1160,Growth Manager,Referral,Remote,2026-01-24,32,485,16.2,Hired,False,1
+APP_1161,Product Analyst,Naukri,On-site,2026-01-24,5,960,11.0,Offer,False,0
+APP_1162,HR / Talent Lead,Naukri,Hybrid,2026-01-04,30,907,22.4,Offer,False,0
+APP_1163,Software Engineer,Naukri,Remote,2026-03-08,5,986,26.2,Rejected,False,0
+APP_1164,Growth Manager,LinkedIn,Remote,2026-02-03,36,1194,15.3,Applied,False,0
+APP_1165,Growth Manager,Cold Outreach,Hybrid,2026-06-26,18,321,13.5,Screened,False,0
+APP_1166,Software Engineer,Referral,Remote,2026-04-26,24,310,27.2,Screened,False,0
+APP_1167,Product Analyst,LinkedIn,Remote,2026-01-23,34,1167,15.8,Rejected,False,0
+APP_1168,Software Engineer,LinkedIn,Remote,2026-04-19,40,1222,16.8,Screened,False,0
+APP_1169,Product Analyst,Naukri,On-site,2026-03-10,10,1009,13.7,Hired,False,1
+APP_1170,Software Engineer,Naukri,Hybrid,2026-04-05,10,995,26.0,Offer,False,0
+APP_1171,Software Engineer,LinkedIn,Hybrid,2026-03-03,8,1212,18.5,Screened,False,0
+APP_1172,Founder's Office,Naukri,Remote,2026-06-18,16,897,22.8,Screened,False,0
+APP_1173,Growth Manager,LinkedIn,Remote,2026-02-26,34,1192,23.9,Screened,False,0
+APP_1174,Software Engineer,Naukri,Hybrid,2026-02-23,37,1015,,Interview,True,0
+APP_1175,Software Engineer,LinkedIn,Hybrid,2026-03-11,12,1121,15.5,Screened,False,0
+APP_1176,HR / Talent Lead,Naukri,Remote,2026-04-11,5,993,24.7,Applied,False,0
+APP_1177,Growth Manager,Referral,Hybrid,2026-02-26,14,471,14.0,Rejected,False,0
+APP_1178,HR / Talent Lead,Job Board,On-site,2026-05-18,33,1526,23.5,Rejected,False,0
+APP_1179,Growth Manager,LinkedIn,Hybrid,2026-06-17,31,1233,26.7,Screened,False,0
+APP_1180,HR / Talent Lead,Referral,Hybrid,2026-05-15,7,469,19.7,Screened,False,0
+APP_1181,Software Engineer,LinkedIn,On-site,2026-04-13,27,1124,22.3,Applied,False,0
+APP_1182,Software Engineer,Job Board,Remote,2026-06-15,43,1646,23.7,Offer,False,0
+APP_1183,Founder's Office,Job Board,Hybrid,2026-03-26,33,1584,24.6,Rejected,False,0
+APP_1184,HR / Talent Lead,LinkedIn,On-site,2026-03-02,23,1184,14.7,Applied,False,0
+APP_1185,Product Analyst,Naukri,Remote,2026-01-03,22,854,7.1,Applied,False,0
+APP_1186,Founder's Office,Cold Outreach,Hybrid,2026-05-08,41,343,14.8,Hired,False,1
+APP_1187,HR / Talent Lead,Naukri,Hybrid,2026-06-28,24,894,20.8,Offer,False,0
+APP_1188,HR / Talent Lead,Naukri,Hybrid,2026-03-27,6,941,15.9,Applied,False,0
+APP_1189,Founder's Office,LinkedIn,Hybrid,2026-02-16,15,1266,22.5,Offer,False,0
+APP_1190,Software Engineer,LinkedIn,On-site,2026-03-17,44,1255,13.9,Screened,False,0
+APP_1191,HR / Talent Lead,Job Board,Hybrid,2026-02-07,22,1623,20.0,Screened,False,0
+APP_1192,Software Engineer,Job Board,Remote,2026-06-13,15,1619,10.1,Hired,False,1
+APP_1193,Founder's Office,Naukri,On-site,2026-06-18,19,978,22.5,Rejected,False,0
+APP_1194,Software Engineer,Referral,Remote,2026-05-21,38,418,18.0,Interview,False,0
+APP_1195,Growth Manager,Referral,Remote,2026-03-28,35,476,10.5,Rejected,False,0
+APP_1196,Product Analyst,Cold Outreach,Hybrid,2026-02-27,3,208,12.4,Interview,False,0
+APP_1197,HR / Talent Lead,Job Board,Hybrid,2026-02-19,17,1585,22.5,Hired,False,1
+APP_1198,Product Analyst,Job Board,Remote,2026-01-30,15,1572,,Interview,True,0
+APP_1199,Software Engineer,Cold Outreach,On-site,2026-04-11,19,349,10.8,Rejected,False,0
+APP_1200,HR / Talent Lead,Naukri,Hybrid,2026-01-25,26,959,27.3,Rejected,False,0
+APP_1201,Software Engineer,LinkedIn,Hybrid,2026-04-22,10,1296,21.7,Applied,False,0
+APP_1202,Growth Manager,LinkedIn,Remote,2026-06-04,29,1314,27.1,Rejected,False,0
+APP_1203,Founder's Office,Job Board,On-site,2026-06-28,25,1596,15.4,Rejected,False,0
+APP_1204,HR / Talent Lead,Naukri,On-site,2026-05-06,10,841,16.5,Hired,False,1
+APP_1205,Growth Manager,LinkedIn,Hybrid,2026-05-03,10,1152,25.8,Screened,False,0
+APP_1206,Growth Manager,LinkedIn,Remote,2026-02-16,28,1323,17.6,Rejected,False,0
+APP_1207,HR / Talent Lead,Naukri,Remote,2026-04-28,15,986,21.6,Rejected,False,0
+APP_1208,Software Engineer,LinkedIn,Remote,2026-02-08,41,1173,11.5,Screened,False,0
+APP_1209,Growth Manager,LinkedIn,Remote,2026-01-16,39,1138,15.8,Rejected,False,0
+APP_1210,Product Analyst,Naukri,Remote,2026-01-22,30,921,,Applied,True,0
+APP_1211,Growth Manager,Naukri,On-site,2026-02-23,27,814,10.5,Applied,False,0
+APP_1212,Software Engineer,Naukri,Hybrid,2026-05-29,18,998,6.0,Interview,False,0
+APP_1213,Software Engineer,LinkedIn,Remote,2026-01-16,4,1256,6.9,Interview,False,0
+APP_1214,Product Analyst,Cold Outreach,Remote,2026-02-28,20,322,27.5,Offer,False,0
+APP_1215,Growth Manager,LinkedIn,Remote,2026-01-31,19,1210,11.3,Applied,False,0
+APP_1216,Software Engineer,Referral,Remote,2026-06-19,32,430,20.6,Rejected,False,0
+APP_1217,HR / Talent Lead,Cold Outreach,Remote,2026-02-01,41,282,24.5,Applied,False,0
+APP_1218,Founder's Office,Naukri,Remote,2026-06-11,15,809,18.1,Applied,False,0
+APP_1219,Founder's Office,Cold Outreach,Hybrid,2026-01-09,34,291,9.4,Applied,False,0
+APP_1220,Founder's Office,Naukri,On-site,2026-05-19,31,828,22.0,Interview,False,0
+APP_1221,Growth Manager,Naukri,Remote,2026-01-10,32,1006,19.2,Rejected,False,0
+APP_1222,Product Analyst,LinkedIn,Remote,2026-01-17,20,1134,22.1,Offer,False,0
+APP_1223,Software Engineer,Referral,On-site,2026-03-09,15,305,22.9,Rejected,False,0
+APP_1224,HR / Talent Lead,LinkedIn,Remote,2026-02-17,23,1239,27.5,Applied,False,0
+APP_1225,HR / Talent Lead,LinkedIn,Remote,2026-06-29,32,1210,18.6,Interview,False,0
+APP_1226,Growth Manager,Job Board,On-site,2026-04-21,23,1437,13.5,Interview,False,0
+APP_1227,Founder's Office,Referral,Remote,2026-06-02,19,376,20.3,Interview,False,0
+APP_1228,Growth Manager,Job Board,Hybrid,2026-05-03,42,1492,7.5,Applied,False,0
+APP_1229,Product Analyst,Naukri,Hybrid,2026-05-29,21,946,25.7,Offer,False,0
+APP_1230,Product Analyst,Cold Outreach,Remote,2026-04-11,17,266,8.6,Interview,False,0
+APP_1231,Software Engineer,Naukri,Remote,2026-04-12,11,935,13.2,Hired,False,1
+APP_1232,Software Engineer,Naukri,Hybrid,2026-03-06,12,807,23.9,Interview,False,0
+APP_1233,Product Analyst,Referral,Remote,2026-02-20,33,546,19.1,Applied,False,0
+APP_1234,Product Analyst,LinkedIn,Remote,2026-02-05,25,1221,14.7,Offer,False,0
+APP_1235,Product Analyst,Cold Outreach,Hybrid,2026-03-22,32,283,,Applied,True,0
+APP_1236,Growth Manager,LinkedIn,Hybrid,2026-05-07,35,1274,24.8,Rejected,False,0
+APP_1237,Product Analyst,LinkedIn,Remote,2026-03-29,11,1231,13.5,Offer,False,0
+APP_1238,HR / Talent Lead,Naukri,On-site,2026-04-14,3,978,25.1,Applied,False,0
+APP_1239,Founder's Office,LinkedIn,Remote,2026-01-15,37,1184,7.9,Rejected,False,0
+APP_1240,Product Analyst,Job Board,On-site,2026-04-06,13,1594,23.1,Interview,False,0
+APP_1241,Founder's Office,Job Board,Hybrid,2026-06-16,36,1444,24.6,Applied,False,0
+APP_1242,Founder's Office,Job Board,Hybrid,2026-05-03,18,1535,10.0,Offer,False,0
+APP_1243,Founder's Office,Referral,Hybrid,2026-01-01,11,386,15.5,Screened,False,0
+APP_1244,Growth Manager,LinkedIn,On-site,2026-05-31,34,1115,9.6,Rejected,False,0
+APP_1245,HR / Talent Lead,Job Board,Remote,2026-05-02,17,1476,21.5,Rejected,False,0
+APP_1246,Growth Manager,Referral,Hybrid,2026-06-16,14,494,17.8,Rejected,False,0
+APP_1247,Growth Manager,Job Board,Remote,2026-05-06,35,1639,20.0,Interview,False,0
+APP_1248,Software Engineer,Job Board,Remote,2026-02-26,16,1408,10.3,Interview,False,0
+APP_1249,Product Analyst,Job Board,Remote,2026-03-22,10,1459,10.7,Hired,False,1
+APP_1250,Product Analyst,LinkedIn,On-site,2026-06-11,10,1177,6.9,Applied,False,0
+APP_1251,HR / Talent Lead,Referral,On-site,2026-06-18,29,376,13.1,Interview,False,0
+APP_1252,HR / Talent Lead,Job Board,Remote,2026-03-14,14,1644,18.3,Interview,False,0
+APP_1253,Product Analyst,Referral,Remote,2026-05-21,3,548,24.9,Applied,False,0
+APP_1254,Software Engineer,LinkedIn,Hybrid,2026-03-11,42,1170,20.7,Interview,False,0
+APP_1255,Product Analyst,Naukri,Remote,2026-01-06,44,814,15.6,Rejected,False,0
+APP_1256,Software Engineer,Job Board,Remote,2026-03-25,13,1470,27.0,Rejected,False,0
+APP_1257,HR / Talent Lead,Naukri,Hybrid,2026-02-21,41,901,21.8,Applied,False,0
+APP_1258,Founder's Office,Naukri,Hybrid,2026-01-03,33,1025,26.5,Applied,False,0
+APP_1259,HR / Talent Lead,LinkedIn,On-site,2026-03-22,19,1268,17.6,Screened,False,0
+APP_1260,HR / Talent Lead,Naukri,Remote,2026-03-04,35,821,11.7,Rejected,False,0
+APP_1261,Growth Manager,Job Board,Remote,2026-02-18,34,1551,7.2,Applied,False,0
+APP_1262,Founder's Office,LinkedIn,Hybrid,2026-03-17,31,1212,22.0,Hired,False,1
+APP_1263,Growth Manager,Naukri,Hybrid,2026-04-22,23,1028,8.7,Applied,False,0
+APP_1264,Growth Manager,Job Board,Hybrid,2026-06-24,23,1571,12.7,Offer,False,0
+APP_1265,Software Engineer,Cold Outreach,Hybrid,2026-04-19,42,200,17.7,Screened,False,0
+APP_1266,Product Analyst,Naukri,Remote,2026-03-06,25,809,18.4,Hired,False,1
+APP_1267,Founder's Office,Cold Outreach,On-site,2026-03-22,8,434,19.2,Screened,False,0
+APP_1268,HR / Talent Lead,Referral,Remote,2026-01-15,24,507,9.7,Offer,False,0
+APP_1269,Software Engineer,LinkedIn,Remote,2026-04-10,40,1209,14.4,Screened,False,0
+APP_1270,Founder's Office,Cold Outreach,Hybrid,2026-02-01,39,399,19.6,Hired,False,1
+APP_1271,Software Engineer,Cold Outreach,Remote,2026-04-06,10,383,27.3,Rejected,False,0
+APP_1272,Software Engineer,Job Board,Remote,2026-05-08,43,1512,22.0,Applied,False,0
+APP_1273,HR / Talent Lead,Job Board,On-site,2026-05-26,37,1616,26.3,Rejected,False,0
+APP_1274,Product Analyst,Naukri,Hybrid,2026-04-23,13,849,22.8,Interview,False,0
+APP_1275,Growth Manager,Naukri,Hybrid,2026-03-24,26,811,19.0,Applied,False,0
+APP_1276,Product Analyst,Cold Outreach,Remote,2026-02-12,23,288,10.2,Interview,False,0
+APP_1277,HR / Talent Lead,Naukri,Hybrid,2026-04-26,4,1008,,Applied,True,0
+APP_1278,HR / Talent Lead,Cold Outreach,Remote,2026-06-12,42,387,19.7,Hired,False,1
+APP_1279,HR / Talent Lead,Cold Outreach,Remote,2026-03-19,21,353,19.3,Hired,False,1
+APP_1280,Founder's Office,Job Board,On-site,2026-02-27,41,1637,,Applied,True,0
+APP_1281,Product Analyst,Referral,Hybrid,2026-02-02,30,411,17.6,Interview,False,0
+APP_1282,Product Analyst,Referral,Hybrid,2026-01-14,19,377,13.4,Rejected,False,0
+APP_1283,Software Engineer,LinkedIn,Remote,2026-06-11,8,1268,17.4,Rejected,False,0
+APP_1284,Software Engineer,Naukri,On-site,2026-05-12,21,963,10.3,Interview,False,0
+APP_1285,Software Engineer,LinkedIn,Hybrid,2026-02-28,40,1220,23.7,Rejected,False,0
+APP_1286,HR / Talent Lead,Referral,Hybrid,2026-06-06,30,322,10.1,Interview,False,0
+APP_1287,Product Analyst,Naukri,Hybrid,2026-03-24,4,970,7.9,Screened,False,0
+APP_1288,HR / Talent Lead,LinkedIn,Remote,2026-05-14,40,1233,15.6,Rejected,False,0
+APP_1289,Founder's Office,Naukri,Remote,2026-05-01,39,1038,20.5,Interview,False,0
+APP_1290,Software Engineer,LinkedIn,Hybrid,2026-06-26,6,1296,15.6,Interview,False,0
+APP_1291,HR / Talent Lead,LinkedIn,Remote,2026-06-17,24,1270,12.1,Interview,False,0
+APP_1292,HR / Talent Lead,Cold Outreach,Remote,2026-03-24,28,224,18.3,Rejected,False,0
+APP_1293,Founder's Office,Referral,On-site,2026-01-27,38,317,13.6,Rejected,False,0
+APP_1294,Growth Manager,LinkedIn,Hybrid,2026-03-21,15,1289,26.5,Interview,False,0
+APP_1295,Product Analyst,Naukri,Hybrid,2026-05-14,34,940,26.3,Screened,False,0
+APP_1296,Growth Manager,Cold Outreach,Hybrid,2026-01-13,19,242,17.1,Interview,False,0
+APP_1297,Software Engineer,LinkedIn,Hybrid,2026-03-05,43,1177,13.2,Interview,False,0
+APP_1298,HR / Talent Lead,Naukri,Remote,2026-05-27,38,827,22.2,Screened,False,0
+APP_1299,Founder's Office,LinkedIn,Remote,2026-03-21,21,1245,,Hired,True,1
+APP_1300,Founder's Office,LinkedIn,Remote,2026-05-03,37,1158,16.4,Interview,False,0
+APP_1301,Product Analyst,Naukri,Remote,2026-02-12,42,987,13.4,Screened,False,0
+APP_1302,Growth Manager,Naukri,Hybrid,2026-03-30,30,862,26.3,Applied,False,0
+APP_1303,Product Analyst,Naukri,Remote,2026-05-28,3,984,6.3,Screened,False,0
+APP_1304,HR / Talent Lead,Cold Outreach,Hybrid,2026-04-05,44,291,18.2,Rejected,False,0
+APP_1305,Product Analyst,Job Board,Remote,2026-06-21,20,1578,22.3,Screened,False,0
+APP_1306,Founder's Office,Naukri,Remote,2026-05-31,42,855,16.7,Applied,False,0
+APP_1307,Founder's Office,Referral,Remote,2026-01-02,35,454,7.9,Interview,False,0
+APP_1308,Software Engineer,Cold Outreach,Remote,2026-04-30,14,359,27.4,Screened,False,0
+APP_1309,Software Engineer,LinkedIn,Remote,2026-01-22,10,1210,17.4,Applied,False,0
+APP_1310,HR / Talent Lead,Referral,Remote,2026-04-25,26,436,19.5,Screened,False,0
+APP_1311,Growth Manager,LinkedIn,Remote,2026-02-26,18,1331,11.2,Interview,False,0
+APP_1312,Product Analyst,LinkedIn,Hybrid,2026-03-13,6,1323,,Interview,True,0
+APP_1313,HR / Talent Lead,Job Board,Remote,2026-01-07,40,1611,15.4,Screened,False,0
+APP_1314,Software Engineer,Cold Outreach,Remote,2026-04-29,29,419,7.6,Interview,False,0
+APP_1315,Product Analyst,Naukri,Hybrid,2026-04-24,11,1024,8.3,Rejected,False,0
+APP_1316,Software Engineer,Referral,Remote,2026-01-16,18,367,24.4,Screened,False,0
+APP_1317,Product Analyst,LinkedIn,On-site,2026-03-24,14,1145,11.3,Screened,False,0
+APP_1318,Founder's Office,LinkedIn,Hybrid,2026-06-28,33,1348,10.3,Screened,False,0
+APP_1319,HR / Talent Lead,LinkedIn,Remote,2026-03-13,26,1325,,Interview,True,0
+APP_1320,Product Analyst,Naukri,Hybrid,2026-05-04,16,1039,22.9,Hired,False,1
+APP_1321,Founder's Office,Cold Outreach,Remote,2026-04-23,27,266,7.4,Screened,False,0
+APP_1322,Founder's Office,Naukri,Hybrid,2026-01-12,36,953,18.7,Hired,False,1
+APP_1323,Product Analyst,LinkedIn,Remote,2026-05-06,5,1235,8.6,Applied,False,0
+APP_1324,Product Analyst,Job Board,On-site,2026-02-22,26,1405,6.8,Interview,False,0
+APP_1325,Product Analyst,Cold Outreach,Remote,2026-03-16,44,407,7.2,Hired,False,1
+APP_1326,Founder's Office,Naukri,Hybrid,2026-05-13,11,823,24.4,Screened,False,0
+APP_1327,Founder's Office,Naukri,Hybrid,2026-01-27,28,975,8.6,Interview,False,0
+APP_1328,Product Analyst,Referral,Remote,2026-05-20,22,530,,Screened,True,0
+APP_1329,Software Engineer,LinkedIn,Remote,2026-05-25,42,1193,15.6,Hired,False,1
+APP_1330,Software Engineer,Referral,Hybrid,2026-05-14,12,472,24.6,Applied,False,0
+APP_1331,Growth Manager,Cold Outreach,On-site,2026-04-07,21,212,11.8,Rejected,False,0
+APP_1332,HR / Talent Lead,LinkedIn,Remote,2026-01-05,5,1296,15.3,Applied,False,0
+APP_1333,Software Engineer,LinkedIn,Hybrid,2026-02-26,26,1124,6.9,Rejected,False,0
+APP_1334,Founder's Office,LinkedIn,On-site,2026-06-05,7,1247,15.9,Screened,False,0
+APP_1335,Software Engineer,LinkedIn,On-site,2026-03-19,5,1217,18.7,Hired,False,1
+APP_1336,Growth Manager,Job Board,Remote,2026-03-10,29,1481,18.6,Screened,False,0
+APP_1337,Growth Manager,Cold Outreach,Hybrid,2026-04-28,18,310,13.3,Rejected,False,0
+APP_1338,HR / Talent Lead,Referral,Remote,2026-04-30,17,381,12.9,Applied,False,0
+APP_1339,Software Engineer,LinkedIn,On-site,2026-02-28,37,1165,8.3,Applied,False,0
+APP_1340,Founder's Office,Referral,Hybrid,2026-02-02,14,501,14.1,Interview,False,0
+APP_1341,Founder's Office,Referral,Remote,2026-03-03,43,546,8.2,Applied,False,0
+APP_1342,Product Analyst,LinkedIn,Hybrid,2026-02-19,28,1144,22.9,Applied,False,0
+APP_1343,Founder's Office,Referral,Remote,2026-04-22,36,413,27.3,Rejected,False,0
+APP_1344,HR / Talent Lead,Referral,On-site,2026-01-19,25,474,27.3,Rejected,False,0
+APP_1345,Founder's Office,Naukri,On-site,2026-05-03,33,862,25.0,Screened,False,0
+APP_1346,Founder's Office,Naukri,Hybrid,2026-02-16,22,875,,Rejected,True,0
+APP_1347,Founder's Office,LinkedIn,Remote,2026-06-16,14,1338,21.4,Interview,False,0
+APP_1348,Product Analyst,Referral,Hybrid,2026-02-02,25,504,12.3,Screened,False,0
+APP_1349,Founder's Office,Naukri,Remote,2026-05-21,6,913,19.9,Hired,False,1
+APP_1350,Product Analyst,Naukri,Remote,2026-03-25,25,910,16.0,Offer,False,0
+APP_1351,Product Analyst,Job Board,On-site,2026-05-15,3,1648,16.6,Rejected,False,0
+APP_1352,Founder's Office,Naukri,Remote,2026-03-20,27,982,22.7,Screened,False,0
+APP_1353,Growth Manager,LinkedIn,Remote,2026-01-14,4,1302,12.2,Offer,False,0
+APP_1354,Growth Manager,LinkedIn,On-site,2026-05-27,32,1246,13.0,Applied,False,0
+APP_1355,Product Analyst,Naukri,Remote,2026-05-08,5,834,26.3,Applied,False,0
+APP_1356,Founder's Office,LinkedIn,Remote,2026-02-23,23,1330,7.2,Applied,False,0
+APP_1357,Growth Manager,Naukri,On-site,2026-05-28,27,852,16.7,Rejected,False,0
+APP_1358,Founder's Office,Job Board,Remote,2026-01-29,22,1425,26.1,Rejected,False,0
+APP_1359,Founder's Office,Naukri,Hybrid,2026-01-24,24,1037,19.4,Hired,False,1
+APP_1360,Founder's Office,Referral,On-site,2026-03-23,23,313,18.0,Interview,False,0
+APP_1361,Software Engineer,Naukri,On-site,2026-03-04,35,917,11.5,Screened,False,0
+APP_1362,Founder's Office,Referral,Hybrid,2026-04-15,40,344,13.6,Applied,False,0
+APP_1363,Software Engineer,Naukri,Remote,2026-02-26,17,971,24.7,Screened,False,0
+APP_1364,Product Analyst,Job Board,Remote,2026-05-16,17,1615,18.3,Screened,False,0
+APP_1365,Growth Manager,Referral,On-site,2026-03-03,27,532,17.3,Hired,False,1
+APP_1366,Growth Manager,Job Board,On-site,2026-06-06,23,1592,8.2,Interview,False,0
+APP_1367,Growth Manager,Job Board,Hybrid,2026-01-17,26,1450,6.4,Applied,False,0
+APP_1368,Founder's Office,LinkedIn,Remote,2026-03-07,7,1270,27.2,Applied,False,0
+APP_1369,Growth Manager,LinkedIn,Remote,2026-01-06,8,1218,14.3,Applied,False,0
+APP_1370,Growth Manager,LinkedIn,Remote,2026-02-27,25,1313,,Interview,True,0
+APP_1371,Growth Manager,LinkedIn,Hybrid,2026-03-10,6,1250,,Rejected,True,0
+APP_1372,Product Analyst,LinkedIn,Remote,2026-06-05,29,1283,21.0,Offer,False,0
+APP_1373,Founder's Office,Naukri,On-site,2026-03-03,20,1045,26.5,Rejected,False,0
+APP_1374,HR / Talent Lead,LinkedIn,Hybrid,2026-06-18,23,1118,18.7,Interview,False,0
+APP_1375,Software Engineer,Referral,Remote,2026-03-23,30,381,8.8,Screened,False,0
+APP_1376,HR / Talent Lead,Cold Outreach,Hybrid,2026-06-18,37,275,18.8,Applied,False,0
+APP_1377,HR / Talent Lead,LinkedIn,Remote,2026-06-26,24,1282,22.9,Rejected,False,0
+APP_1378,Founder's Office,Cold Outreach,Hybrid,2026-06-26,42,419,14.9,Hired,False,1
+APP_1379,Founder's Office,LinkedIn,Hybrid,2026-03-12,25,1191,25.4,Applied,False,0
+APP_1380,Founder's Office,LinkedIn,On-site,2026-05-11,5,1287,20.3,Interview,False,0
+APP_1381,Growth Manager,Naukri,On-site,2026-01-10,42,986,25.8,Interview,False,0
+APP_1382,Product Analyst,Naukri,Remote,2026-04-08,12,832,19.7,Offer,False,0
+APP_1383,Growth Manager,Job Board,Remote,2026-03-30,27,1546,8.9,Rejected,False,0
+APP_1384,Product Analyst,Cold Outreach,Hybrid,2026-02-04,10,227,12.8,Interview,False,0
+APP_1385,Product Analyst,Cold Outreach,Remote,2026-01-02,13,322,10.4,Interview,False,0
+APP_1386,HR / Talent Lead,LinkedIn,Remote,2026-05-04,7,1279,26.0,Applied,False,0
+APP_1387,HR / Talent Lead,LinkedIn,Remote,2026-01-24,39,1225,22.7,Applied,False,0
+APP_1388,Product Analyst,Cold Outreach,Hybrid,2026-03-15,40,376,20.9,Applied,False,0
+APP_1389,Product Analyst,Cold Outreach,Remote,2026-06-15,31,236,12.6,Applied,False,0
+APP_1390,Growth Manager,Job Board,Hybrid,2026-01-22,7,1553,10.0,Hired,False,1
+APP_1391,Growth Manager,Referral,On-site,2026-06-03,11,398,22.6,Hired,False,1
+APP_1392,HR / Talent Lead,Referral,Remote,2026-06-20,4,397,16.4,Applied,False,0
+APP_1393,Founder's Office,Cold Outreach,Remote,2026-02-08,3,326,11.0,Rejected,False,0
+APP_1394,Product Analyst,Referral,Remote,2026-06-06,42,526,19.6,Applied,False,0
+APP_1395,Growth Manager,Job Board,On-site,2026-01-20,32,1567,6.9,Screened,False,0
+APP_1396,HR / Talent Lead,Job Board,Remote,2026-02-10,13,1479,13.2,Screened,False,0
+APP_1397,Growth Manager,Referral,Remote,2026-05-28,30,337,16.3,Screened,False,0
+APP_1398,Product Analyst,Cold Outreach,Remote,2026-04-18,14,276,9.3,Screened,False,0
+APP_1399,Product Analyst,Cold Outreach,Hybrid,2026-05-27,41,325,27.7,Interview,False,0
+APP_1400,Software Engineer,LinkedIn,Remote,2026-03-25,28,1186,10.6,Interview,False,0
+APP_1401,Founder's Office,Job Board,Hybrid,2026-04-21,15,1453,8.9,Rejected,False,0
+APP_1402,Software Engineer,Naukri,On-site,2026-03-07,10,949,10.5,Applied,False,0
+APP_1403,HR / Talent Lead,Cold Outreach,Remote,2026-06-07,30,215,22.9,Applied,False,0
+APP_1404,Growth Manager,Referral,On-site,2026-02-22,32,327,15.4,Applied,False,0
+APP_1405,HR / Talent Lead,Job Board,Remote,2026-02-03,11,1639,18.4,Offer,False,0
+APP_1406,Product Analyst,Referral,On-site,2026-05-30,41,462,6.5,Applied,False,0
+APP_1407,Software Engineer,LinkedIn,Hybrid,2026-03-08,33,1287,6.8,Rejected,False,0
+APP_1408,Software Engineer,Job Board,On-site,2026-05-14,23,1572,15.8,Interview,False,0
+APP_1409,Software Engineer,LinkedIn,Remote,2026-01-27,36,1145,24.0,Interview,False,0
+APP_1410,HR / Talent Lead,Referral,Remote,2026-01-10,33,371,25.5,Interview,False,0
+APP_1411,Product Analyst,Job Board,Remote,2026-03-14,27,1635,,Applied,True,0
+APP_1412,Growth Manager,Job Board,Remote,2026-04-06,14,1582,17.8,Applied,False,0
+APP_1413,Growth Manager,Naukri,Remote,2026-02-17,3,1046,26.1,Screened,False,0
+APP_1414,HR / Talent Lead,Naukri,Remote,2026-03-11,24,1013,14.5,Interview,False,0
+APP_1415,Software Engineer,Referral,Remote,2026-04-10,42,384,24.3,Screened,False,0
+APP_1416,Founder's Office,LinkedIn,Remote,2026-02-28,39,1125,8.9,Applied,False,0
+APP_1417,HR / Talent Lead,Referral,On-site,2026-01-02,3,531,26.6,Rejected,False,0
+APP_1418,HR / Talent Lead,Naukri,Hybrid,2026-06-06,3,884,22.5,Applied,False,0
+APP_1419,Product Analyst,Cold Outreach,Remote,2026-03-06,44,352,26.7,Rejected,False,0
+APP_1420,Growth Manager,Cold Outreach,Remote,2026-03-24,44,432,20.9,Hired,False,1
+APP_1421,HR / Talent Lead,Cold Outreach,Remote,2026-06-03,23,264,14.0,Screened,False,0
+APP_1422,HR / Talent Lead,LinkedIn,On-site,2026-01-10,17,1233,26.6,Applied,False,0
+APP_1423,Software Engineer,Referral,Remote,2026-02-22,19,450,12.1,Applied,False,0
+APP_1424,Software Engineer,LinkedIn,Hybrid,2026-03-20,24,1214,13.3,Offer,False,0
+APP_1425,Founder's Office,Naukri,On-site,2026-02-28,40,863,21.4,Offer,False,0
+APP_1426,Product Analyst,Referral,On-site,2026-05-30,37,386,22.8,Hired,False,1
+APP_1427,Founder's Office,Job Board,Hybrid,2026-06-28,18,1570,26.4,Rejected,False,0
+APP_1428,Software Engineer,Referral,On-site,2026-02-17,10,406,10.5,Offer,False,0
+APP_1429,Growth Manager,LinkedIn,On-site,2026-05-29,19,1250,23.6,Applied,False,0
+APP_1430,Software Engineer,LinkedIn,Hybrid,2026-05-03,19,1195,22.2,Screened,False,0
+APP_1431,Product Analyst,Cold Outreach,Hybrid,2026-01-22,28,357,7.4,Rejected,False,0
+APP_1432,Software Engineer,Naukri,Hybrid,2026-04-10,15,876,14.5,Screened,False,0
+APP_1433,Product Analyst,LinkedIn,Hybrid,2026-04-08,19,1334,12.2,Applied,False,0
+APP_1434,Product Analyst,LinkedIn,Hybrid,2026-06-07,40,1245,12.7,Hired,False,1
+APP_1435,Product Analyst,Cold Outreach,Remote,2026-01-25,19,286,27.6,Interview,False,0
+APP_1436,Product Analyst,LinkedIn,Remote,2026-01-28,16,1306,20.1,Rejected,False,0
+APP_1437,Product Analyst,Cold Outreach,Remote,2026-04-23,8,424,21.8,Offer,False,0
+APP_1438,Growth Manager,Cold Outreach,Remote,2026-02-14,37,348,27.5,Applied,False,0
+APP_1439,Founder's Office,LinkedIn,Remote,2026-03-09,16,1156,,Rejected,True,0
+APP_1440,HR / Talent Lead,LinkedIn,Remote,2026-01-07,10,1202,23.6,Screened,False,0
+APP_1441,Founder's Office,Job Board,Hybrid,2026-02-18,17,1550,15.6,Screened,False,0
+APP_1442,Product Analyst,Referral,Remote,2026-05-17,29,390,25.1,Interview,False,0
+APP_1443,Growth Manager,Referral,On-site,2026-06-13,15,344,10.0,Applied,False,0
+APP_1444,Software Engineer,Cold Outreach,Remote,2026-03-24,33,371,26.8,Interview,False,0
+APP_1445,Growth Manager,Job Board,Remote,2026-05-09,37,1609,10.8,Applied,False,0
+APP_1446,Founder's Office,Job Board,Hybrid,2026-05-18,8,1487,13.2,Interview,False,0
+APP_1447,Growth Manager,Cold Outreach,Hybrid,2026-06-13,7,314,22.6,Screened,False,0
+APP_1448,Growth Manager,Referral,Remote,2026-03-14,24,346,14.7,Hired,False,1
+APP_1449,Product Analyst,LinkedIn,On-site,2026-02-15,25,1267,19.4,Rejected,False,0
+APP_1450,Growth Manager,Cold Outreach,On-site,2026-04-16,27,378,15.8,Applied,False,0
+APP_1451,HR / Talent Lead,Naukri,Remote,2026-06-09,36,969,22.3,Screened,False,0
+APP_1452,Founder's Office,Referral,Remote,2026-02-01,28,434,11.0,Screened,False,0
+APP_1453,Growth Manager,Job Board,On-site,2026-01-06,7,1449,7.3,Applied,False,0
+APP_1454,Software Engineer,LinkedIn,Hybrid,2026-06-25,28,1275,12.6,Hired,False,1
+APP_1455,Product Analyst,Referral,Hybrid,2026-06-15,22,383,16.4,Hired,False,1
+APP_1456,HR / Talent Lead,LinkedIn,On-site,2026-05-25,8,1190,9.7,Applied,False,0
+APP_1457,Software Engineer,Referral,Remote,2026-03-15,8,433,13.8,Screened,False,0
+APP_1458,Growth Manager,LinkedIn,Remote,2026-04-24,20,1190,14.8,Applied,False,0
+APP_1459,Software Engineer,LinkedIn,Remote,2026-01-27,6,1236,7.3,Offer,False,0
+APP_1460,Founder's Office,LinkedIn,Hybrid,2026-02-23,19,1344,18.8,Applied,False,0
+APP_1461,HR / Talent Lead,Naukri,Hybrid,2026-06-27,16,908,25.5,Rejected,False,0
+APP_1462,Growth Manager,Cold Outreach,Hybrid,2026-06-12,16,256,9.3,Hired,False,1
+APP_1463,Product Analyst,Naukri,Remote,2026-03-26,15,830,19.2,Screened,False,0
+APP_1464,Growth Manager,Job Board,Remote,2026-05-07,9,1420,20.6,Interview,False,0
+APP_1465,Product Analyst,Referral,Hybrid,2026-06-02,17,389,15.2,Rejected,False,0
+APP_1466,Growth Manager,LinkedIn,Hybrid,2026-06-05,21,1139,21.4,Interview,False,0
+APP_1467,Software Engineer,Job Board,Hybrid,2026-04-21,37,1511,15.0,Applied,False,0
+APP_1468,Software Engineer,LinkedIn,Remote,2026-01-15,19,1144,17.1,Screened,False,0
+APP_1469,Software Engineer,Job Board,On-site,2026-05-12,37,1476,6.2,Rejected,False,0
+APP_1470,Founder's Office,LinkedIn,Remote,2026-04-03,21,1276,21.2,Offer,False,0
+APP_1471,Product Analyst,Job Board,On-site,2026-05-03,22,1486,20.5,Offer,False,0
+APP_1472,Software Engineer,LinkedIn,Remote,2026-03-14,38,1247,6.8,Rejected,False,0
+APP_1473,Founder's Office,Job Board,Hybrid,2026-06-04,37,1500,14.1,Rejected,False,0
+APP_1474,Product Analyst,Naukri,Remote,2026-06-03,34,1045,27.5,Rejected,False,0
+APP_1475,Growth Manager,Job Board,On-site,2026-05-27,42,1516,15.3,Applied,False,0
+APP_1476,Founder's Office,LinkedIn,Hybrid,2026-04-02,26,1191,17.0,Interview,False,0
+APP_1477,HR / Talent Lead,Naukri,Remote,2026-01-17,19,944,26.0,Hired,False,1
+APP_1478,Founder's Office,Job Board,Remote,2026-02-12,9,1427,21.8,Hired,False,1
+APP_1479,Founder's Office,Naukri,Remote,2026-05-01,3,968,18.8,Offer,False,0
+APP_1480,Product Analyst,Naukri,Remote,2026-02-10,37,993,23.6,Applied,False,0
+APP_1481,Growth Manager,Naukri,On-site,2026-06-19,34,824,25.0,Hired,False,1
+APP_1482,HR / Talent Lead,Referral,Remote,2026-06-27,38,357,16.1,Hired,False,1
+APP_1483,Software Engineer,Naukri,Hybrid,2026-06-17,15,1041,16.5,Applied,False,0
+APP_1484,Software Engineer,Naukri,Hybrid,2026-02-08,8,840,14.5,Interview,False,0
+APP_1485,Founder's Office,Job Board,Hybrid,2026-04-23,16,1533,27.3,Applied,False,0
+APP_1486,Product Analyst,LinkedIn,Remote,2026-05-31,39,1174,21.3,Screened,False,0
+APP_1487,Product Analyst,LinkedIn,Remote,2026-04-21,17,1348,7.8,Applied,False,0
+APP_1488,Software Engineer,Job Board,Hybrid,2026-06-29,6,1437,25.0,Interview,False,0
+APP_1489,HR / Talent Lead,Job Board,On-site,2026-02-16,42,1533,16.6,Interview,False,0
+APP_1490,Growth Manager,Referral,Remote,2026-03-04,18,472,7.5,Offer,False,0
+APP_1491,HR / Talent Lead,Naukri,Remote,2026-04-20,30,874,18.1,Offer,False,0
+APP_1492,Growth Manager,LinkedIn,Hybrid,2026-03-10,18,1241,15.2,Rejected,False,0
+APP_1493,Software Engineer,LinkedIn,On-site,2026-02-12,6,1165,25.3,Screened,False,0
+APP_1494,Growth Manager,Referral,Remote,2026-06-25,28,467,10.5,Applied,False,0
+APP_1495,Product Analyst,Referral,Remote,2026-02-03,30,302,24.2,Rejected,False,0
+APP_1496,Founder's Office,Naukri,On-site,2026-02-09,34,1046,18.3,Applied,False,0
+APP_1497,Founder's Office,LinkedIn,Remote,2026-03-02,4,1216,7.2,Rejected,False,0
+APP_1498,Software Engineer,Job Board,Remote,2026-06-27,33,1498,27.4,Rejected,False,0
+APP_1499,Product Analyst,Job Board,Hybrid,2026-03-03,5,1624,,Interview,True,0
+APP_1500,HR / Talent Lead,Naukri,On-site,2026-02-27,10,951,12.4,Rejected,False,0
+APP_1501,Product Analyst,Naukri,Remote,2026-06-10,26,818,16.3,Applied,False,0
+APP_1502,Founder's Office,Referral,Hybrid,2026-03-16,17,445,24.9,Screened,False,0
+APP_1503,Founder's Office,Cold Outreach,Hybrid,2026-01-16,33,391,12.7,Offer,False,0
+APP_1504,Product Analyst,Naukri,Hybrid,2026-03-23,11,1040,10.2,Screened,False,0
+APP_1505,Product Analyst,LinkedIn,Hybrid,2026-04-04,41,1215,8.8,Rejected,False,0
+APP_1506,Founder's Office,Job Board,Hybrid,2026-02-17,4,1524,12.6,Applied,False,0
+APP_1507,Founder's Office,Cold Outreach,Remote,2026-05-18,10,287,23.2,Interview,False,0
+APP_1508,Software Engineer,Job Board,Hybrid,2026-03-23,9,1636,16.4,Interview,False,0
+APP_1509,Software Engineer,Cold Outreach,Hybrid,2026-02-07,41,234,11.0,Offer,False,0
+APP_1510,Product Analyst,Naukri,Hybrid,2026-05-07,44,989,9.7,Screened,False,0
+APP_1511,Software Engineer,Referral,On-site,2026-01-19,18,300,13.3,Screened,False,0
+APP_1512,Founder's Office,Job Board,Remote,2026-06-13,37,1627,26.7,Rejected,False,0
+APP_1513,Founder's Office,Job Board,On-site,2026-03-04,32,1552,,Applied,True,0
+APP_1514,Product Analyst,LinkedIn,On-site,2026-03-18,12,1272,27.7,Rejected,False,0
+APP_1515,Product Analyst,LinkedIn,Remote,2026-06-23,40,1276,16.7,Interview,False,0
+APP_1516,Product Analyst,Referral,Hybrid,2026-05-11,20,425,9.9,Hired,False,1
+APP_1517,HR / Talent Lead,Cold Outreach,Remote,2026-04-12,7,434,25.6,Hired,False,1
+APP_1518,Software Engineer,Job Board,Remote,2026-03-06,31,1625,16.1,Screened,False,0
+APP_1519,Product Analyst,LinkedIn,Remote,2026-04-30,41,1188,21.6,Interview,False,0
+APP_1520,Growth Manager,Naukri,Remote,2026-04-01,36,943,27.6,Rejected,False,0
+APP_1521,Growth Manager,Referral,Remote,2026-01-08,25,525,,Interview,True,0
+APP_1522,Founder's Office,Job Board,On-site,2026-06-28,7,1620,8.1,Rejected,False,0
+APP_1523,Software Engineer,Cold Outreach,Remote,2026-03-14,32,346,21.9,Interview,False,0
+APP_1524,Product Analyst,Cold Outreach,On-site,2026-05-14,8,350,12.2,Applied,False,0
+APP_1525,Growth Manager,Referral,Hybrid,2026-04-17,6,510,10.1,Screened,False,0
+APP_1526,Software Engineer,Referral,On-site,2026-03-30,31,324,6.9,Rejected,False,0
+APP_1527,Founder's Office,LinkedIn,Hybrid,2026-02-08,25,1115,,Screened,True,0
+APP_1528,HR / Talent Lead,LinkedIn,Remote,2026-04-23,8,1281,23.0,Rejected,False,0
+APP_1529,Software Engineer,Job Board,Hybrid,2026-01-28,34,1642,9.0,Rejected,False,0
+APP_1530,Software Engineer,Cold Outreach,Remote,2026-04-07,44,272,16.3,Screened,False,0
+APP_1531,HR / Talent Lead,Job Board,Hybrid,2026-02-06,20,1528,19.3,Applied,False,0
+APP_1532,Software Engineer,Job Board,On-site,2026-05-17,17,1441,15.4,Hired,False,1
+APP_1533,Founder's Office,Naukri,Remote,2026-03-23,42,946,6.6,Screened,False,0
+APP_1534,Founder's Office,Cold Outreach,Remote,2026-02-25,34,424,23.2,Hired,False,1
+APP_1535,HR / Talent Lead,Job Board,Hybrid,2026-03-26,11,1561,6.2,Interview,False,0
+APP_1536,Product Analyst,Cold Outreach,On-site,2026-01-02,39,279,22.8,Interview,False,0
+APP_1537,Growth Manager,LinkedIn,Hybrid,2026-02-27,12,1335,25.7,Hired,False,1
+APP_1538,Product Analyst,Referral,Remote,2026-04-17,22,403,15.5,Screened,False,0
+APP_1539,Software Engineer,LinkedIn,Hybrid,2026-05-03,8,1282,17.8,Interview,False,0
+APP_1540,Growth Manager,Job Board,Remote,2026-06-17,5,1545,16.5,Screened,False,0
+APP_1541,HR / Talent Lead,Naukri,Hybrid,2026-06-13,44,833,14.6,Screened,False,0
+APP_1542,HR / Talent Lead,LinkedIn,On-site,2026-04-24,13,1188,25.5,Interview,False,0
+APP_1543,Growth Manager,Naukri,Hybrid,2026-04-17,19,924,25.7,Rejected,False,0
+APP_1544,Founder's Office,Naukri,On-site,2026-02-06,34,844,13.4,Screened,False,0
+APP_1545,Growth Manager,Referral,Remote,2026-03-20,6,433,19.5,Interview,False,0
+APP_1546,Software Engineer,LinkedIn,Hybrid,2026-04-02,6,1120,26.4,Offer,False,0
+APP_1547,Founder's Office,Naukri,On-site,2026-01-18,19,921,27.2,Screened,False,0
+APP_1548,HR / Talent Lead,Naukri,Remote,2026-04-08,43,869,17.2,Screened,False,0
+APP_1549,Growth Manager,Cold Outreach,On-site,2026-03-04,21,295,,Rejected,True,0
+APP_1550,Product Analyst,Naukri,Remote,2026-05-30,7,904,12.1,Hired,False,1
+APP_1551,Product Analyst,Job Board,Hybrid,2026-05-19,34,1447,27.1,Interview,False,0
+APP_1552,Software Engineer,Naukri,On-site,2026-01-04,24,1034,9.1,Offer,False,0
+APP_1553,Product Analyst,Naukri,Hybrid,2026-05-15,8,838,18.8,Applied,False,0
+APP_1554,Growth Manager,Job Board,Remote,2026-03-02,37,1430,12.2,Offer,False,0
+APP_1555,Growth Manager,Referral,Hybrid,2026-04-17,24,533,12.1,Interview,False,0
+APP_1556,Product Analyst,LinkedIn,Hybrid,2026-02-23,3,1109,14.9,Interview,False,0
+APP_1557,Growth Manager,LinkedIn,On-site,2026-03-29,22,1129,28.0,Screened,False,0
+APP_1558,Software Engineer,Cold Outreach,Remote,2026-03-09,24,448,7.2,Applied,False,0
+APP_1559,Founder's Office,Naukri,Remote,2026-05-09,13,1043,18.7,Applied,False,0
+APP_1560,Software Engineer,Cold Outreach,Hybrid,2026-02-24,15,217,7.8,Rejected,False,0
+APP_1561,Software Engineer,LinkedIn,Remote,2026-01-03,44,1287,9.4,Interview,False,0
+APP_1562,Growth Manager,LinkedIn,Hybrid,2026-06-15,5,1187,15.7,Interview,False,0
+APP_1563,Founder's Office,LinkedIn,Hybrid,2026-05-01,11,1343,17.2,Applied,False,0
+APP_1564,Growth Manager,Referral,On-site,2026-05-09,14,424,11.7,Applied,False,0
+APP_1565,HR / Talent Lead,Naukri,Hybrid,2026-04-12,25,872,13.0,Hired,False,1
+APP_1566,Growth Manager,Referral,Hybrid,2026-02-07,16,522,7.9,Interview,False,0
+APP_1567,Growth Manager,Referral,Remote,2026-03-26,35,314,12.7,Interview,False,0
+APP_1568,Growth Manager,Job Board,Remote,2026-06-06,20,1403,27.3,Screened,False,0
+APP_1569,Founder's Office,Referral,Remote,2026-05-13,43,490,26.8,Hired,False,1
+APP_1570,Growth Manager,Naukri,Remote,2026-04-02,11,967,13.4,Applied,False,0
+APP_1571,Founder's Office,Cold Outreach,Hybrid,2026-01-21,25,208,18.6,Applied,False,0
+APP_1572,Product Analyst,Referral,Hybrid,2026-04-19,12,408,26.0,Interview,False,0
+APP_1573,HR / Talent Lead,Naukri,Hybrid,2026-02-16,21,936,6.1,Screened,False,0
+APP_1574,Founder's Office,Job Board,On-site,2026-03-25,7,1553,23.8,Screened,False,0
+APP_1575,Product Analyst,Job Board,On-site,2026-03-24,25,1531,26.9,Offer,False,0
+APP_1576,Founder's Office,LinkedIn,On-site,2026-02-04,32,1308,8.0,Offer,False,0
+APP_1577,Founder's Office,Job Board,Hybrid,2026-03-10,27,1415,9.6,Rejected,False,0
+APP_1578,HR / Talent Lead,Referral,Hybrid,2026-05-09,30,442,27.1,Interview,False,0
+APP_1579,Software Engineer,LinkedIn,Remote,2026-05-20,36,1198,17.8,Applied,False,0
+APP_1580,Software Engineer,Referral,Remote,2026-01-27,27,420,6.3,Screened,False,0
+APP_1581,Founder's Office,Job Board,Remote,2026-02-25,12,1451,11.7,Rejected,False,0
+APP_1582,Growth Manager,Referral,On-site,2026-01-23,16,368,15.9,Interview,False,0
+APP_1583,Product Analyst,Referral,On-site,2026-06-02,44,546,21.2,Hired,False,1
+APP_1584,Growth Manager,Naukri,Remote,2026-01-21,32,804,,Applied,True,0
+APP_1585,Growth Manager,LinkedIn,Hybrid,2026-03-02,43,1119,27.9,Interview,False,0
+APP_1586,Founder's Office,LinkedIn,On-site,2026-03-04,27,1178,12.3,Applied,False,0
+APP_1587,Founder's Office,LinkedIn,Remote,2026-05-02,16,1245,17.8,Interview,False,0
+APP_1588,Founder's Office,LinkedIn,Remote,2026-02-21,37,1210,17.7,Rejected,False,0
+APP_1589,Founder's Office,LinkedIn,On-site,2026-03-29,36,1101,14.9,Rejected,False,0
+APP_1590,Software Engineer,LinkedIn,Remote,2026-06-02,12,1192,9.7,Interview,False,0
+APP_1591,Founder's Office,Naukri,Remote,2026-02-24,37,812,27.5,Interview,False,0
+APP_1592,Software Engineer,LinkedIn,Hybrid,2026-02-15,13,1103,24.8,Rejected,False,0
+APP_1593,Software Engineer,Referral,On-site,2026-02-01,13,469,17.0,Offer,False,0
+APP_1594,Founder's Office,Job Board,Hybrid,2026-02-24,23,1508,19.3,Applied,False,0
+APP_1595,HR / Talent Lead,Referral,Remote,2026-04-06,23,373,11.0,Interview,False,0
+APP_1596,Product Analyst,Naukri,Remote,2026-05-13,24,988,18.0,Screened,False,0
+APP_1597,Growth Manager,LinkedIn,Hybrid,2026-02-05,9,1194,21.3,Interview,False,0
+APP_1598,Software Engineer,LinkedIn,Hybrid,2026-04-20,19,1204,17.3,Interview,False,0
+APP_1599,Product Analyst,LinkedIn,Hybrid,2026-06-26,4,1107,27.8,Interview,False,0
+APP_1600,Founder's Office,LinkedIn,Remote,2026-04-16,14,1166,19.4,Screened,False,0
+APP_1601,Growth Manager,LinkedIn,On-site,2026-02-27,44,1339,,Applied,True,0
+APP_1602,Growth Manager,LinkedIn,Remote,2026-02-08,20,1290,23.0,Interview,False,0
+APP_1603,Software Engineer,LinkedIn,Remote,2026-03-21,13,1209,9.8,Rejected,False,0
+APP_1604,Founder's Office,LinkedIn,Remote,2026-04-07,18,1108,14.5,Offer,False,0
+APP_1605,HR / Talent Lead,Referral,Remote,2026-04-23,20,521,13.6,Screened,False,0
+APP_1606,Software Engineer,LinkedIn,Hybrid,2026-03-02,37,1216,15.5,Rejected,False,0
+APP_1607,HR / Talent Lead,Referral,Hybrid,2026-05-17,28,310,23.2,Rejected,False,0
+APP_1608,Founder's Office,Naukri,Remote,2026-01-06,18,898,16.7,Screened,False,0
+APP_1609,Founder's Office,Naukri,Hybrid,2026-04-19,8,1028,23.5,Applied,False,0
+APP_1610,Software Engineer,LinkedIn,Remote,2026-02-04,44,1141,18.7,Hired,False,1
+APP_1611,Founder's Office,Cold Outreach,Hybrid,2026-02-08,14,340,13.5,Rejected,False,0
+APP_1612,Product Analyst,Naukri,On-site,2026-05-30,15,963,23.8,Rejected,False,0
+APP_1613,Growth Manager,LinkedIn,Remote,2026-06-18,6,1219,11.2,Rejected,False,0
+APP_1614,Software Engineer,Job Board,Hybrid,2026-04-28,41,1540,10.9,Offer,False,0
+APP_1615,HR / Talent Lead,Job Board,Remote,2026-01-05,4,1411,17.1,Interview,False,0
+APP_1616,Product Analyst,LinkedIn,Remote,2026-06-19,28,1136,11.7,Applied,False,0
+APP_1617,Software Engineer,LinkedIn,Remote,2026-03-28,29,1173,6.2,Screened,False,0
+APP_1618,Founder's Office,Cold Outreach,Hybrid,2026-03-17,29,447,20.3,Interview,False,0
+APP_1619,Founder's Office,Cold Outreach,Hybrid,2026-06-07,17,272,17.2,Offer,False,0
+APP_1620,Founder's Office,LinkedIn,Remote,2026-02-26,10,1151,15.8,Interview,False,0
+APP_1621,Founder's Office,LinkedIn,On-site,2026-05-07,9,1298,,Hired,True,1
+APP_1622,HR / Talent Lead,Referral,Hybrid,2026-01-29,42,429,18.6,Screened,False,0
+APP_1623,Product Analyst,Referral,On-site,2026-06-14,14,545,25.0,Interview,False,0
+APP_1624,Growth Manager,Naukri,Hybrid,2026-03-28,15,855,9.1,Applied,False,0
+APP_1625,HR / Talent Lead,Referral,Hybrid,2026-05-21,19,359,18.5,Interview,False,0
+APP_1626,HR / Talent Lead,Referral,Remote,2026-06-09,19,322,,Hired,True,1
+APP_1627,Growth Manager,Cold Outreach,Remote,2026-02-15,38,302,18.8,Offer,False,0
+APP_1628,Growth Manager,LinkedIn,On-site,2026-04-26,23,1139,21.8,Rejected,False,0
+APP_1629,Founder's Office,LinkedIn,Remote,2026-04-22,10,1163,14.2,Screened,False,0
+APP_1630,HR / Talent Lead,Cold Outreach,On-site,2026-05-31,7,430,8.0,Interview,False,0
+APP_1631,Software Engineer,Job Board,Hybrid,2026-02-14,28,1484,16.1,Screened,False,0
+APP_1632,Growth Manager,Naukri,Remote,2026-05-25,18,950,14.7,Interview,False,0
+APP_1633,Growth Manager,Naukri,Remote,2026-04-14,38,956,25.1,Rejected,False,0
+APP_1634,Product Analyst,LinkedIn,Remote,2026-03-26,30,1305,11.4,Offer,False,0
+APP_1635,Software Engineer,Referral,On-site,2026-05-14,31,517,27.3,Rejected,False,0
+APP_1636,Software Engineer,Naukri,Remote,2026-04-18,14,978,,Screened,True,0
+APP_1637,Growth Manager,LinkedIn,Remote,2026-01-18,39,1296,11.4,Rejected,False,0
+APP_1638,Founder's Office,LinkedIn,Remote,2026-04-04,32,1346,13.7,Applied,False,0
+APP_1639,Product Analyst,Referral,Remote,2026-05-30,25,522,25.7,Rejected,False,0
+APP_1640,Software Engineer,LinkedIn,Hybrid,2026-02-02,18,1188,27.3,Screened,False,0
+APP_1641,Growth Manager,Referral,Remote,2026-06-07,16,330,15.8,Screened,False,0
+APP_1642,Software Engineer,LinkedIn,On-site,2026-05-06,12,1277,13.1,Interview,False,0
+APP_1643,Product Analyst,Referral,Remote,2026-06-09,9,319,17.6,Rejected,False,0
+APP_1644,Product Analyst,LinkedIn,Remote,2026-06-19,39,1335,21.1,Applied,False,0
+APP_1645,HR / Talent Lead,Job Board,Hybrid,2026-05-02,31,1582,12.0,Screened,False,0
+APP_1646,Growth Manager,Naukri,Remote,2026-05-18,5,1008,22.2,Rejected,False,0
+APP_1647,Product Analyst,Naukri,On-site,2026-04-25,17,1036,7.1,Screened,False,0
+APP_1648,HR / Talent Lead,Cold Outreach,Hybrid,2026-06-13,38,329,7.1,Applied,False,0
+APP_1649,HR / Talent Lead,Referral,Remote,2026-06-11,21,452,14.5,Interview,False,0
+APP_1650,Software Engineer,LinkedIn,Hybrid,2026-01-28,15,1112,13.8,Screened,False,0
+APP_1651,Software Engineer,Naukri,Remote,2026-01-11,44,921,12.9,Rejected,False,0
+APP_1652,HR / Talent Lead,Naukri,Remote,2026-06-16,23,902,16.8,Hired,False,1
+APP_1653,Software Engineer,Cold Outreach,On-site,2026-02-16,39,419,13.1,Interview,False,0
+APP_1654,Product Analyst,Referral,Hybrid,2026-05-07,29,405,10.2,Rejected,False,0
+APP_1655,Founder's Office,LinkedIn,On-site,2026-05-27,31,1218,12.8,Interview,False,0
+APP_1656,Product Analyst,LinkedIn,Hybrid,2026-04-28,22,1169,27.4,Applied,False,0
+APP_1657,HR / Talent Lead,Referral,Hybrid,2026-05-23,27,494,15.0,Screened,False,0
+APP_1658,HR / Talent Lead,Naukri,Remote,2026-05-06,8,985,15.8,Interview,False,0
+APP_1659,Product Analyst,Naukri,Remote,2026-06-05,38,898,18.7,Applied,False,0
+APP_1660,Software Engineer,Referral,On-site,2026-06-01,4,381,,Rejected,True,0
+APP_1661,Software Engineer,Job Board,Remote,2026-03-13,24,1474,11.3,Hired,False,1
+APP_1662,HR / Talent Lead,Naukri,On-site,2026-04-17,34,917,21.0,Screened,False,0
+APP_1663,Growth Manager,LinkedIn,Hybrid,2026-05-17,18,1183,21.8,Interview,False,0
+APP_1664,Software Engineer,LinkedIn,Remote,2026-06-24,20,1291,19.4,Hired,False,1
+APP_1665,Product Analyst,LinkedIn,Hybrid,2026-02-02,7,1168,7.9,Rejected,False,0
+APP_1666,Software Engineer,LinkedIn,Hybrid,2026-01-19,38,1310,20.9,Rejected,False,0
+APP_1667,Product Analyst,LinkedIn,Remote,2026-03-15,32,1313,7.4,Interview,False,0
+APP_1668,HR / Talent Lead,LinkedIn,On-site,2026-06-17,21,1158,19.1,Hired,False,1
+APP_1669,Software Engineer,LinkedIn,Hybrid,2026-06-24,25,1287,22.3,Interview,False,0
+APP_1670,Product Analyst,LinkedIn,Remote,2026-06-06,36,1310,10.6,Interview,False,0
+APP_1671,HR / Talent Lead,Job Board,Hybrid,2026-06-27,15,1525,24.5,Applied,False,0
+APP_1672,Growth Manager,LinkedIn,On-site,2026-04-08,31,1210,6.7,Applied,False,0
+APP_1673,Product Analyst,Naukri,Remote,2026-05-21,38,861,24.6,Interview,False,0
+APP_1674,Growth Manager,Referral,On-site,2026-05-09,24,443,16.1,Screened,False,0
+APP_1675,Growth Manager,Job Board,Remote,2026-06-11,38,1527,10.8,Applied,False,0
+APP_1676,Founder's Office,LinkedIn,Hybrid,2026-04-03,11,1315,8.9,Hired,False,1
+APP_1677,Software Engineer,Referral,Hybrid,2026-06-25,41,404,27.0,Applied,False,0
+APP_1678,Product Analyst,Job Board,Remote,2026-02-17,21,1467,,Interview,True,0
+APP_1679,Growth Manager,Job Board,Remote,2026-06-26,40,1414,10.4,Interview,False,0
+APP_1680,Founder's Office,Cold Outreach,Hybrid,2026-03-05,8,416,13.7,Rejected,False,0
+APP_1681,HR / Talent Lead,LinkedIn,Hybrid,2026-03-02,17,1335,19.6,Interview,False,0
+APP_1682,Product Analyst,LinkedIn,Hybrid,2026-06-06,22,1282,18.0,Applied,False,0
+APP_1683,Growth Manager,Naukri,Remote,2026-02-08,11,834,8.8,Interview,False,0
+APP_1684,Software Engineer,Job Board,On-site,2026-05-08,34,1582,12.4,Rejected,False,0
+APP_1685,Founder's Office,Naukri,Hybrid,2026-03-29,6,813,11.3,Rejected,False,0
+APP_1686,Growth Manager,Naukri,On-site,2026-01-26,20,976,10.7,Interview,False,0
+APP_1687,Software Engineer,LinkedIn,Remote,2026-01-17,7,1310,,Screened,True,0
+APP_1688,Growth Manager,Cold Outreach,Hybrid,2026-03-12,22,301,21.5,Rejected,False,0
+APP_1689,Product Analyst,LinkedIn,Hybrid,2026-01-13,25,1199,10.8,Applied,False,0
+APP_1690,Product Analyst,Referral,Remote,2026-03-10,13,306,14.1,Offer,False,0
+APP_1691,Product Analyst,Referral,Hybrid,2026-01-26,39,329,14.6,Interview,False,0
+APP_1692,Founder's Office,Naukri,Remote,2026-02-18,24,1010,27.5,Applied,False,0
+APP_1693,Product Analyst,LinkedIn,Hybrid,2026-01-07,6,1148,27.0,Screened,False,0
+APP_1694,Software Engineer,LinkedIn,Hybrid,2026-02-27,31,1316,23.6,Screened,False,0
+APP_1695,Growth Manager,Naukri,Remote,2026-02-18,36,943,11.3,Offer,False,0
+APP_1696,HR / Talent Lead,LinkedIn,Hybrid,2026-04-13,15,1210,7.5,Rejected,False,0
+APP_1697,Software Engineer,Naukri,Hybrid,2026-02-22,44,1045,13.0,Screened,False,0
+APP_1698,Software Engineer,LinkedIn,Remote,2026-03-03,11,1331,11.9,Rejected,False,0
+APP_1699,Product Analyst,Referral,On-site,2026-01-17,44,478,17.1,Applied,False,0
+APP_1700,Founder's Office,Naukri,On-site,2026-06-20,33,871,23.1,Interview,False,0
+APP_1701,Growth Manager,LinkedIn,Hybrid,2026-01-25,9,1309,24.9,Applied,False,0
+APP_1702,Founder's Office,Referral,Remote,2026-05-11,6,519,24.6,Rejected,False,0
+APP_1703,Growth Manager,LinkedIn,Hybrid,2026-01-29,21,1179,13.9,Hired,False,1
+APP_1704,Growth Manager,LinkedIn,Hybrid,2026-04-27,44,1343,21.1,Offer,False,0
+APP_1705,Founder's Office,Job Board,Remote,2026-06-09,32,1482,12.9,Rejected,False,0
+APP_1706,Software Engineer,Referral,Hybrid,2026-01-26,33,341,7.3,Offer,False,0
+APP_1707,Growth Manager,Cold Outreach,Hybrid,2026-05-04,37,216,21.4,Rejected,False,0
+APP_1708,Founder's Office,LinkedIn,Hybrid,2026-05-24,23,1290,6.2,Hired,False,1
+APP_1709,Growth Manager,Naukri,Remote,2026-01-25,33,972,15.0,Rejected,False,0
+APP_1710,HR / Talent Lead,Cold Outreach,Hybrid,2026-02-23,21,404,13.2,Interview,False,0
+APP_1711,Software Engineer,Naukri,On-site,2026-06-05,33,806,21.3,Applied,False,0
+APP_1712,Product Analyst,Referral,Remote,2026-03-14,34,454,22.9,Interview,False,0
+APP_1713,Growth Manager,Referral,Hybrid,2026-04-30,4,309,12.7,Applied,False,0
+APP_1714,HR / Talent Lead,Referral,On-site,2026-02-25,12,333,23.9,Interview,False,0
+APP_1715,Product Analyst,Job Board,Hybrid,2026-03-06,4,1435,12.5,Interview,False,0
+APP_1716,Product Analyst,Cold Outreach,Remote,2026-04-03,4,352,15.8,Offer,False,0
+APP_1717,Growth Manager,Job Board,Hybrid,2026-03-27,26,1405,22.0,Applied,False,0
+APP_1718,Founder's Office,LinkedIn,Hybrid,2026-03-21,19,1251,21.2,Applied,False,0
+APP_1719,Growth Manager,Cold Outreach,On-site,2026-06-18,34,345,27.7,Interview,False,0
+APP_1720,HR / Talent Lead,Job Board,Hybrid,2026-04-18,18,1614,11.0,Rejected,False,0
+APP_1721,Product Analyst,LinkedIn,On-site,2026-06-28,18,1233,20.6,Screened,False,0
+APP_1722,Growth Manager,LinkedIn,Remote,2026-04-28,41,1128,19.4,Interview,False,0
+APP_1723,Founder's Office,Cold Outreach,Remote,2026-06-06,33,325,26.1,Hired,False,1
+APP_1724,Growth Manager,Naukri,Hybrid,2026-03-24,26,952,9.4,Offer,False,0
+APP_1725,Software Engineer,Cold Outreach,Remote,2026-05-27,3,382,22.5,Screened,False,0
+APP_1726,Founder's Office,LinkedIn,Remote,2026-06-18,13,1180,18.5,Interview,False,0
+APP_1727,HR / Talent Lead,Cold Outreach,Remote,2026-06-22,23,373,12.0,Screened,False,0
+APP_1728,Product Analyst,LinkedIn,Remote,2026-01-15,6,1251,16.4,Rejected,False,0
+APP_1729,Growth Manager,LinkedIn,Remote,2026-05-11,9,1174,13.3,Applied,False,0
+APP_1730,Founder's Office,LinkedIn,On-site,2026-05-19,28,1125,18.7,Screened,False,0
+APP_1731,Software Engineer,Cold Outreach,Remote,2026-06-23,14,326,25.6,Applied,False,0
+APP_1732,Founder's Office,Naukri,Hybrid,2026-01-30,33,914,18.5,Screened,False,0
+APP_1733,Software Engineer,Naukri,Hybrid,2026-02-26,19,925,19.9,Hired,False,1
+APP_1734,HR / Talent Lead,Referral,On-site,2026-05-26,35,525,17.4,Screened,False,0
+APP_1735,Product Analyst,Job Board,Remote,2026-06-28,13,1427,7.1,Applied,False,0
+APP_1736,HR / Talent Lead,Referral,On-site,2026-05-08,30,430,11.1,Interview,False,0
+APP_1737,Growth Manager,Cold Outreach,Hybrid,2026-02-17,34,274,,Applied,True,0
+APP_1738,Founder's Office,Referral,Hybrid,2026-05-16,3,465,12.8,Applied,False,0
+APP_1739,Software Engineer,Referral,Hybrid,2026-01-22,30,488,10.0,Rejected,False,0
+APP_1740,Software Engineer,Referral,On-site,2026-01-06,44,377,,Hired,True,1
+APP_1741,Founder's Office,Referral,Remote,2026-04-14,9,478,13.1,Rejected,False,0
+APP_1742,Founder's Office,Cold Outreach,Hybrid,2026-02-05,4,289,11.7,Rejected,False,0
+APP_1743,Growth Manager,Naukri,Hybrid,2026-03-20,44,975,16.2,Offer,False,0
+APP_1744,HR / Talent Lead,LinkedIn,Hybrid,2026-04-26,26,1120,8.9,Applied,False,0
+APP_1745,Software Engineer,Job Board,On-site,2026-02-26,6,1453,26.4,Hired,False,1
+APP_1746,Growth Manager,Referral,Remote,2026-02-18,21,483,25.1,Rejected,False,0
+APP_1747,HR / Talent Lead,Naukri,On-site,2026-06-22,28,902,21.6,Hired,False,1
+APP_1748,Growth Manager,Job Board,Remote,2026-03-23,13,1621,8.3,Interview,False,0
+APP_1749,Software Engineer,Naukri,Remote,2026-03-07,42,858,23.1,Screened,False,0
+APP_1750,Founder's Office,LinkedIn,Remote,2026-03-18,13,1171,23.8,Rejected,False,0
+APP_1751,Founder's Office,Job Board,Remote,2026-02-14,5,1578,22.9,Hired,False,1
+APP_1752,HR / Talent Lead,Naukri,Hybrid,2026-03-20,14,819,8.5,Rejected,False,0
+APP_1753,Product Analyst,Referral,Remote,2026-01-20,5,411,20.2,Applied,False,0
+APP_1754,HR / Talent Lead,LinkedIn,Remote,2026-05-03,44,1323,24.4,Screened,False,0
+APP_1755,Product Analyst,Cold Outreach,On-site,2026-03-08,29,413,18.7,Screened,False,0
+APP_1756,Growth Manager,Naukri,On-site,2026-03-24,4,858,20.2,Hired,False,1
+APP_1757,Growth Manager,Naukri,On-site,2026-01-03,18,870,16.1,Applied,False,0
+APP_1758,Software Engineer,Job Board,On-site,2026-03-05,4,1536,17.6,Applied,False,0
+APP_1759,Product Analyst,Cold Outreach,Hybrid,2026-02-09,32,308,6.8,Rejected,False,0
+APP_1760,Software Engineer,LinkedIn,Remote,2026-02-28,22,1228,20.1,Applied,False,0
+APP_1761,Founder's Office,Referral,Remote,2026-03-03,40,456,,Rejected,True,0
+APP_1762,Product Analyst,LinkedIn,Hybrid,2026-05-12,30,1290,15.6,Screened,False,0
+APP_1763,HR / Talent Lead,Cold Outreach,Remote,2026-03-01,27,399,12.4,Rejected,False,0
+APP_1764,Founder's Office,LinkedIn,Hybrid,2026-04-26,34,1155,18.0,Interview,False,0
+APP_1765,Founder's Office,Naukri,Remote,2026-03-16,12,1045,8.9,Rejected,False,0
+APP_1766,HR / Talent Lead,Cold Outreach,Remote,2026-05-02,44,395,21.2,Rejected,False,0
+APP_1767,Founder's Office,Job Board,Hybrid,2026-04-17,42,1434,23.5,Applied,False,0
+APP_1768,Product Analyst,Referral,Hybrid,2026-04-06,35,422,9.6,Applied,False,0
+APP_1769,Software Engineer,Cold Outreach,Hybrid,2026-04-01,15,330,8.3,Screened,False,0
+APP_1770,Founder's Office,LinkedIn,Hybrid,2026-06-07,43,1345,9.2,Offer,False,0
+APP_1771,Product Analyst,Cold Outreach,Remote,2026-05-10,44,436,25.3,Rejected,False,0
+APP_1772,Growth Manager,LinkedIn,Remote,2026-03-03,39,1203,17.6,Interview,False,0
+APP_1773,Product Analyst,Referral,On-site,2026-02-18,18,306,16.3,Offer,False,0
+APP_1774,Software Engineer,Cold Outreach,Hybrid,2026-05-17,24,226,8.3,Applied,False,0
+APP_1775,Product Analyst,LinkedIn,Remote,2026-04-02,22,1100,20.3,Rejected,False,0
+APP_1776,HR / Talent Lead,LinkedIn,On-site,2026-06-08,29,1318,25.1,Rejected,False,0
+APP_1777,Software Engineer,Cold Outreach,Remote,2026-05-04,43,407,24.2,Screened,False,0
+APP_1778,Growth Manager,Cold Outreach,Hybrid,2026-03-02,18,429,19.8,Interview,False,0
+APP_1779,HR / Talent Lead,Naukri,Remote,2026-02-17,36,998,7.7,Applied,False,0
+APP_1780,Product Analyst,Naukri,Hybrid,2026-06-02,34,971,8.5,Interview,False,0
+APP_1781,Software Engineer,Naukri,Hybrid,2026-06-13,28,886,7.1,Interview,False,0
+APP_1782,Growth Manager,LinkedIn,Remote,2026-05-16,27,1140,11.7,Applied,False,0
+APP_1783,HR / Talent Lead,Referral,On-site,2026-02-27,4,422,9.0,Interview,False,0
+APP_1784,Growth Manager,LinkedIn,Remote,2026-04-11,14,1174,11.7,Screened,False,0
+APP_1785,Product Analyst,Job Board,Remote,2026-04-22,42,1441,14.5,Interview,False,0
+APP_1786,Growth Manager,Naukri,Remote,2026-06-22,11,916,26.7,Interview,False,0
+APP_1787,Founder's Office,Referral,Remote,2026-03-03,14,460,19.4,Applied,False,0
+APP_1788,HR / Talent Lead,Referral,Remote,2026-02-08,28,477,24.4,Hired,False,1
+APP_1789,Growth Manager,Job Board,Hybrid,2026-02-27,11,1462,21.6,Hired,False,1
+APP_1790,Product Analyst,LinkedIn,On-site,2026-04-09,12,1327,8.5,Screened,False,0
+APP_1791,Product Analyst,Naukri,Hybrid,2026-02-13,34,964,22.2,Applied,False,0
+APP_1792,Growth Manager,Naukri,Remote,2026-01-29,36,1032,12.1,Hired,False,1
+APP_1793,Product Analyst,Naukri,Remote,2026-02-28,22,986,20.1,Rejected,False,0
+APP_1794,Software Engineer,LinkedIn,Remote,2026-03-12,41,1226,13.5,Screened,False,0
+APP_1795,Software Engineer,Job Board,Remote,2026-04-02,4,1608,27.9,Screened,False,0
+APP_1796,Software Engineer,Job Board,Hybrid,2026-01-09,3,1626,11.8,Applied,False,0
+APP_1797,Founder's Office,Naukri,Remote,2026-05-07,38,975,12.1,Interview,False,0
+APP_1798,Growth Manager,Naukri,Hybrid,2026-05-14,26,932,26.5,Applied,False,0
+APP_1799,Founder's Office,Job Board,On-site,2026-06-06,29,1447,6.5,Screened,False,0
+APP_1800,Product Analyst,Cold Outreach,Hybrid,2026-05-25,4,423,21.3,Offer,False,0
+APP_1801,Founder's Office,LinkedIn,On-site,2026-05-24,33,1102,22.0,Interview,False,0
+APP_1802,Product Analyst,Naukri,Hybrid,2026-05-11,16,915,24.4,Screened,False,0
+APP_1803,Product Analyst,Naukri,Hybrid,2026-01-21,4,974,27.4,Interview,False,0
+APP_1804,HR / Talent Lead,Referral,Hybrid,2026-03-05,31,489,27.5,Interview,False,0
+APP_1805,Software Engineer,Cold Outreach,Hybrid,2026-03-31,17,298,7.4,Applied,False,0
+APP_1806,Product Analyst,Job Board,Remote,2026-02-05,14,1515,24.1,Applied,False,0
+APP_1807,HR / Talent Lead,Job Board,Remote,2026-03-03,39,1413,20.2,Rejected,False,0
+APP_1808,Software Engineer,Referral,Remote,2026-06-19,30,490,20.2,Applied,False,0
+APP_1809,Product Analyst,LinkedIn,Hybrid,2026-03-17,22,1211,8.8,Hired,False,1
+APP_1810,Founder's Office,Job Board,Remote,2026-06-19,41,1460,20.3,Rejected,False,0
+APP_1811,Founder's Office,Cold Outreach,On-site,2026-01-13,26,358,,Screened,True,0
+APP_1812,Founder's Office,LinkedIn,Hybrid,2026-01-11,23,1194,26.1,Screened,False,0
+APP_1813,Software Engineer,Job Board,Remote,2026-02-23,12,1416,15.7,Interview,False,0
+APP_1814,Product Analyst,Job Board,Remote,2026-01-16,16,1523,6.9,Rejected,False,0
+APP_1815,Growth Manager,Naukri,On-site,2026-01-08,39,823,14.0,Rejected,False,0
+APP_1816,Founder's Office,Naukri,On-site,2026-04-14,20,915,24.2,Hired,False,1
+APP_1817,Software Engineer,Referral,Hybrid,2026-02-28,26,450,21.4,Applied,False,0
+APP_1818,Founder's Office,LinkedIn,Remote,2026-02-26,16,1181,16.1,Offer,False,0
+APP_1819,Product Analyst,Referral,Remote,2026-02-09,36,349,7.2,Interview,False,0
+APP_1820,Growth Manager,Cold Outreach,Remote,2026-05-10,14,445,15.4,Interview,False,0
+APP_1821,Software Engineer,LinkedIn,Remote,2026-04-04,24,1305,16.3,Applied,False,0
+APP_1822,Product Analyst,Referral,Hybrid,2026-05-18,8,541,26.4,Applied,False,0
+APP_1823,Founder's Office,Referral,Hybrid,2026-02-13,38,378,20.1,Hired,False,1
+APP_1824,Growth Manager,Naukri,Hybrid,2026-05-19,38,878,12.9,Interview,False,0
+APP_1825,Software Engineer,Job Board,On-site,2026-03-21,24,1469,17.6,Screened,False,0
+APP_1826,Growth Manager,Referral,Hybrid,2026-03-22,16,326,7.5,Screened,False,0
+APP_1827,Founder's Office,Referral,Hybrid,2026-01-02,18,314,27.4,Rejected,False,0
+APP_1828,Software Engineer,Cold Outreach,Remote,2026-06-27,38,249,13.9,Hired,False,1
+APP_1829,Growth Manager,Referral,On-site,2026-05-20,27,335,16.5,Screened,False,0
+APP_1830,HR / Talent Lead,LinkedIn,Remote,2026-04-25,34,1346,13.8,Applied,False,0
+APP_1831,Founder's Office,Referral,On-site,2026-03-31,35,307,21.0,Screened,False,0
+APP_1832,Founder's Office,LinkedIn,On-site,2026-01-23,38,1178,20.6,Rejected,False,0
+APP_1833,Founder's Office,LinkedIn,Remote,2026-05-26,22,1230,21.7,Interview,False,0
+APP_1834,HR / Talent Lead,Referral,Hybrid,2026-03-03,20,489,11.9,Interview,False,0
+APP_1835,HR / Talent Lead,Referral,On-site,2026-04-23,40,346,12.9,Interview,False,0
+APP_1836,Product Analyst,Job Board,Hybrid,2026-05-08,5,1604,8.8,Screened,False,0
+APP_1837,Growth Manager,Referral,On-site,2026-03-03,25,404,,Rejected,True,0
+APP_1838,Product Analyst,Naukri,On-site,2026-02-07,34,897,6.9,Interview,False,0
+APP_1839,Growth Manager,Naukri,Remote,2026-06-15,18,1015,19.1,Applied,False,0
+APP_1840,HR / Talent Lead,LinkedIn,Remote,2026-03-02,7,1331,25.1,Applied,False,0
+APP_1841,HR / Talent Lead,Naukri,On-site,2026-05-09,6,895,25.6,Interview,False,0
+APP_1842,Product Analyst,LinkedIn,Hybrid,2026-06-22,23,1288,15.9,Rejected,False,0
+APP_1843,Software Engineer,Job Board,Remote,2026-06-05,42,1559,16.1,Screened,False,0
+APP_1844,Product Analyst,LinkedIn,Remote,2026-05-29,16,1321,7.7,Rejected,False,0
+APP_1845,Growth Manager,Referral,Hybrid,2026-05-02,41,415,20.8,Hired,False,1
+APP_1846,Product Analyst,LinkedIn,On-site,2026-04-20,33,1340,24.1,Screened,False,0
+APP_1847,Founder's Office,Job Board,On-site,2026-01-13,16,1412,11.4,Applied,False,0
+APP_1848,Growth Manager,Naukri,Hybrid,2026-06-04,8,800,15.3,Applied,False,0
+APP_1849,Growth Manager,Naukri,Remote,2026-04-10,14,833,24.5,Hired,False,1
+APP_1850,Software Engineer,LinkedIn,Remote,2026-05-15,18,1289,25.3,Applied,False,0
+APP_1851,HR / Talent Lead,Cold Outreach,On-site,2026-01-22,19,278,11.3,Screened,False,0
+APP_1852,Growth Manager,LinkedIn,Remote,2026-03-15,25,1335,18.1,Interview,False,0
+APP_1853,HR / Talent Lead,Job Board,Remote,2026-05-12,16,1477,10.2,Hired,False,1
+APP_1854,Product Analyst,LinkedIn,Remote,2026-01-23,9,1220,8.2,Applied,False,0
+APP_1855,Founder's Office,LinkedIn,Hybrid,2026-04-29,34,1192,26.0,Interview,False,0
+APP_1856,Software Engineer,LinkedIn,On-site,2026-03-11,17,1197,24.1,Interview,False,0
+APP_1857,HR / Talent Lead,Referral,Remote,2026-03-25,19,381,22.7,Interview,False,0
+APP_1858,Growth Manager,Naukri,Hybrid,2026-04-11,43,1045,7.1,Rejected,False,0
+APP_1859,HR / Talent Lead,LinkedIn,Hybrid,2026-03-25,36,1298,,Applied,True,0
+APP_1860,Growth Manager,Cold Outreach,On-site,2026-06-10,7,420,15.6,Rejected,False,0
+APP_1861,HR / Talent Lead,Referral,Remote,2026-01-28,29,546,13.5,Offer,False,0
+APP_1862,Growth Manager,Naukri,Hybrid,2026-05-16,25,958,18.0,Interview,False,0
+APP_1863,Product Analyst,Referral,Remote,2026-01-01,42,491,8.0,Offer,False,0
+APP_1864,Growth Manager,Referral,On-site,2026-06-14,16,452,22.6,Interview,False,0
+APP_1865,Growth Manager,Naukri,Hybrid,2026-03-04,17,837,18.8,Applied,False,0
+APP_1866,Founder's Office,LinkedIn,Remote,2026-01-22,35,1113,10.1,Offer,False,0
+APP_1867,Growth Manager,LinkedIn,Hybrid,2026-03-11,33,1235,10.1,Interview,False,0
+APP_1868,Founder's Office,Job Board,Hybrid,2026-05-05,37,1490,10.1,Offer,False,0
+APP_1869,Software Engineer,Job Board,Remote,2026-05-29,19,1453,7.3,Screened,False,0
+APP_1870,Founder's Office,Referral,On-site,2026-04-06,30,429,18.9,Rejected,False,0
+APP_1871,Product Analyst,LinkedIn,Remote,2026-06-12,21,1308,24.5,Interview,False,0
+APP_1872,Founder's Office,Naukri,Hybrid,2026-03-20,25,900,6.4,Applied,False,0
+APP_1873,Software Engineer,Referral,Remote,2026-01-05,34,505,7.1,Interview,False,0
+APP_1874,Product Analyst,LinkedIn,Hybrid,2026-03-01,42,1188,18.6,Hired,False,1
+APP_1875,HR / Talent Lead,LinkedIn,Remote,2026-04-30,15,1155,24.0,Hired,False,1
+APP_1876,HR / Talent Lead,Cold Outreach,On-site,2026-02-15,22,293,13.2,Interview,False,0
+APP_1877,Founder's Office,Naukri,Hybrid,2026-06-27,37,892,13.7,Rejected,False,0
+APP_1878,Founder's Office,LinkedIn,Hybrid,2026-06-25,7,1183,19.1,Screened,False,0
+APP_1879,Software Engineer,LinkedIn,Hybrid,2026-05-14,11,1184,12.0,Interview,False,0
+APP_1880,Software Engineer,LinkedIn,Hybrid,2026-02-25,31,1288,6.6,Rejected,False,0
+APP_1881,Growth Manager,Naukri,Remote,2026-04-20,8,1044,22.2,Rejected,False,0
+APP_1882,Software Engineer,LinkedIn,Remote,2026-06-06,27,1121,19.8,Offer,False,0
+APP_1883,Growth Manager,LinkedIn,On-site,2026-04-14,33,1134,,Rejected,True,0
+APP_1884,Product Analyst,Cold Outreach,Remote,2026-03-18,24,428,22.3,Applied,False,0
+APP_1885,Founder's Office,LinkedIn,Hybrid,2026-05-26,4,1115,20.9,Rejected,False,0
+APP_1886,Product Analyst,Naukri,On-site,2026-01-02,7,849,10.5,Screened,False,0
+APP_1887,Software Engineer,LinkedIn,Remote,2026-01-08,29,1221,13.8,Applied,False,0
+APP_1888,Product Analyst,LinkedIn,Hybrid,2026-03-16,27,1227,8.8,Screened,False,0
+APP_1889,Product Analyst,LinkedIn,Hybrid,2026-05-05,10,1212,8.9,Interview,False,0
+APP_1890,Product Analyst,Cold Outreach,Hybrid,2026-02-07,3,370,20.9,Screened,False,0
+APP_1891,Software Engineer,Job Board,Remote,2026-06-25,22,1416,24.9,Screened,False,0
+APP_1892,Product Analyst,Cold Outreach,Remote,2026-01-27,25,279,27.2,Applied,False,0
+APP_1893,Growth Manager,Referral,Hybrid,2026-01-20,34,485,19.8,Screened,False,0
+APP_1894,Software Engineer,Naukri,On-site,2026-05-20,13,1046,10.1,Interview,False,0
+APP_1895,Product Analyst,LinkedIn,Hybrid,2026-02-12,41,1229,8.3,Interview,False,0
+APP_1896,Software Engineer,LinkedIn,Hybrid,2026-01-31,26,1231,23.9,Screened,False,0
+APP_1897,HR / Talent Lead,Job Board,Remote,2026-04-01,13,1484,18.7,Hired,False,1
+APP_1898,Growth Manager,LinkedIn,Hybrid,2026-03-02,31,1266,19.6,Rejected,False,0
+APP_1899,Product Analyst,LinkedIn,Remote,2026-04-19,28,1325,,Hired,True,1
+APP_1900,HR / Talent Lead,LinkedIn,On-site,2026-04-01,18,1193,21.5,Screened,False,0
+APP_1901,HR / Talent Lead,LinkedIn,On-site,2026-06-12,37,1233,,Hired,True,1
+APP_1902,Software Engineer,LinkedIn,Hybrid,2026-04-05,22,1180,,Applied,True,0
+APP_1903,HR / Talent Lead,Naukri,On-site,2026-05-23,5,1030,22.4,Applied,False,0
+APP_1904,Growth Manager,Referral,Remote,2026-05-24,3,516,24.7,Screened,False,0
+APP_1905,Growth Manager,Job Board,Hybrid,2026-01-13,3,1468,12.3,Rejected,False,0
+APP_1906,Founder's Office,Cold Outreach,Remote,2026-04-23,19,268,20.1,Screened,False,0
+APP_1907,Growth Manager,Referral,On-site,2026-02-04,4,447,12.9,Applied,False,0
+APP_1908,HR / Talent Lead,LinkedIn,Remote,2026-05-29,31,1291,27.1,Applied,False,0
+APP_1909,Growth Manager,Referral,Hybrid,2026-06-07,22,315,6.7,Rejected,False,0
+APP_1910,Software Engineer,Naukri,On-site,2026-02-17,8,850,18.8,Offer,False,0
+APP_1911,Founder's Office,LinkedIn,Remote,2026-02-04,10,1204,9.7,Screened,False,0
+APP_1912,HR / Talent Lead,Naukri,Remote,2026-03-27,31,964,21.7,Interview,False,0
+APP_1913,Founder's Office,Referral,Hybrid,2026-06-15,35,531,9.9,Interview,False,0
+APP_1914,HR / Talent Lead,Naukri,Hybrid,2026-06-08,5,1000,11.2,Offer,False,0
+APP_1915,Software Engineer,Referral,Remote,2026-06-01,37,496,16.9,Screened,False,0
+APP_1916,Founder's Office,LinkedIn,Remote,2026-04-24,7,1269,26.1,Rejected,False,0
+APP_1917,Product Analyst,Job Board,Remote,2026-06-26,29,1584,10.7,Screened,False,0
+APP_1918,HR / Talent Lead,Cold Outreach,On-site,2026-04-10,14,265,9.2,Offer,False,0
+APP_1919,Product Analyst,LinkedIn,Hybrid,2026-06-09,22,1108,22.7,Applied,False,0
+APP_1920,Founder's Office,Job Board,Remote,2026-04-09,22,1506,17.0,Screened,False,0
+APP_1921,Product Analyst,Referral,Remote,2026-01-03,11,399,26.1,Screened,False,0
+APP_1922,Product Analyst,Job Board,Remote,2026-03-26,41,1485,9.2,Interview,False,0
+APP_1923,Founder's Office,Cold Outreach,Remote,2026-05-05,6,263,20.2,Applied,False,0
+APP_1924,Software Engineer,Referral,Remote,2026-05-18,21,513,,Hired,True,1
+APP_1925,Product Analyst,LinkedIn,Remote,2026-03-24,40,1121,9.4,Screened,False,0
+APP_1926,Product Analyst,LinkedIn,Remote,2026-01-25,29,1261,21.0,Offer,False,0
+APP_1927,Software Engineer,Naukri,Hybrid,2026-03-09,15,982,19.1,Rejected,False,0
+APP_1928,Product Analyst,Naukri,Remote,2026-03-02,15,956,22.6,Interview,False,0
+APP_1929,Founder's Office,LinkedIn,Hybrid,2026-01-29,24,1265,12.8,Hired,False,1
+APP_1930,Product Analyst,LinkedIn,Hybrid,2026-05-07,30,1209,15.9,Offer,False,0
+APP_1931,Growth Manager,Cold Outreach,Hybrid,2026-01-19,24,296,14.9,Screened,False,0
+APP_1932,Software Engineer,Job Board,Hybrid,2026-06-20,21,1417,27.6,Rejected,False,0
+APP_1933,Product Analyst,Naukri,Hybrid,2026-03-15,10,870,12.4,Screened,False,0
+APP_1934,Software Engineer,LinkedIn,On-site,2026-03-02,10,1292,12.5,Interview,False,0
+APP_1935,HR / Talent Lead,LinkedIn,Hybrid,2026-06-20,44,1226,13.8,Hired,False,1
+APP_1936,HR / Talent Lead,LinkedIn,Hybrid,2026-06-02,28,1196,18.4,Screened,False,0
+APP_1937,Product Analyst,Job Board,On-site,2026-01-20,28,1400,11.6,Screened,False,0
+APP_1938,Software Engineer,LinkedIn,Hybrid,2026-02-17,25,1315,,Interview,True,0
+APP_1939,Software Engineer,Naukri,Remote,2026-03-28,15,931,11.8,Rejected,False,0
+APP_1940,Software Engineer,LinkedIn,Remote,2026-06-01,30,1103,25.7,Rejected,False,0
+APP_1941,Growth Manager,Naukri,Remote,2026-05-19,11,924,8.3,Interview,False,0
+APP_1942,HR / Talent Lead,Naukri,On-site,2026-04-20,22,881,20.4,Offer,False,0
+APP_1943,Software Engineer,Cold Outreach,Hybrid,2026-01-28,21,226,26.0,Rejected,False,0
+APP_1944,Software Engineer,LinkedIn,On-site,2026-02-28,41,1270,9.7,Applied,False,0
+APP_1945,Growth Manager,LinkedIn,Hybrid,2026-05-13,14,1158,27.3,Screened,False,0
+APP_1946,Growth Manager,LinkedIn,Hybrid,2026-02-20,17,1131,16.0,Hired,False,1
+APP_1947,Software Engineer,Job Board,Remote,2026-05-29,33,1560,,Rejected,True,0
+APP_1948,Founder's Office,Job Board,Hybrid,2026-01-12,16,1427,20.9,Rejected,False,0
+APP_1949,Software Engineer,Naukri,Hybrid,2026-02-19,13,905,12.6,Interview,False,0
+APP_1950,Software Engineer,Naukri,On-site,2026-05-12,28,904,10.1,Applied,False,0
+APP_1951,Growth Manager,Naukri,Remote,2026-04-23,44,982,12.7,Interview,False,0
+APP_1952,Growth Manager,LinkedIn,Hybrid,2026-06-19,29,1327,8.0,Screened,False,0
+APP_1953,Software Engineer,Job Board,Hybrid,2026-06-15,13,1587,9.2,Screened,False,0
+APP_1954,Software Engineer,Referral,Hybrid,2026-06-02,40,369,8.3,Hired,False,1
+APP_1955,Software Engineer,Referral,Hybrid,2026-01-14,36,361,15.3,Applied,False,0
+APP_1956,Growth Manager,Naukri,Hybrid,2026-02-01,21,1007,23.5,Rejected,False,0
+APP_1957,Software Engineer,LinkedIn,Remote,2026-05-19,8,1133,9.1,Interview,False,0
+APP_1958,Software Engineer,LinkedIn,Hybrid,2026-05-26,40,1186,8.9,Interview,False,0
+APP_1959,Product Analyst,Cold Outreach,Hybrid,2026-06-04,44,313,20.2,Applied,False,0
+APP_1960,Founder's Office,LinkedIn,On-site,2026-02-24,30,1205,10.3,Screened,False,0
+APP_1961,HR / Talent Lead,Naukri,On-site,2026-04-30,3,1015,8.1,Applied,False,0
+APP_1962,Founder's Office,LinkedIn,Remote,2026-03-16,37,1155,9.7,Rejected,False,0
+APP_1963,Product Analyst,Referral,Remote,2026-01-21,42,412,26.3,Rejected,False,0
+APP_1964,HR / Talent Lead,LinkedIn,On-site,2026-06-21,10,1112,24.1,Interview,False,0
+APP_1965,Software Engineer,Referral,Hybrid,2026-05-13,9,483,13.8,Screened,False,0
+APP_1966,Product Analyst,Cold Outreach,On-site,2026-03-28,13,217,20.4,Rejected,False,0
+APP_1967,Software Engineer,LinkedIn,Remote,2026-06-18,41,1281,17.8,Screened,False,0
+APP_1968,Founder's Office,Naukri,Hybrid,2026-02-28,6,1004,20.9,Applied,False,0
+APP_1969,Product Analyst,Referral,On-site,2026-03-30,27,412,21.0,Interview,False,0
+APP_1970,Growth Manager,Naukri,On-site,2026-05-30,14,1028,19.8,Rejected,False,0
+APP_1971,Founder's Office,Job Board,Remote,2026-03-24,28,1570,11.9,Applied,False,0
+APP_1972,Product Analyst,Cold Outreach,Hybrid,2026-03-06,40,238,6.9,Screened,False,0
+APP_1973,Growth Manager,LinkedIn,Hybrid,2026-03-05,14,1288,,Rejected,True,0
+APP_1974,HR / Talent Lead,LinkedIn,Remote,2026-03-12,39,1269,,Applied,True,0
+APP_1975,Founder's Office,LinkedIn,Hybrid,2026-01-04,26,1308,18.5,Applied,False,0
+APP_1976,Software Engineer,Naukri,Hybrid,2026-05-23,18,878,24.3,Interview,False,0
+APP_1977,Product Analyst,LinkedIn,On-site,2026-04-14,15,1245,27.8,Rejected,False,0
+APP_1978,Software Engineer,Referral,Hybrid,2026-05-30,27,450,9.6,Interview,False,0
+APP_1979,Growth Manager,Naukri,Remote,2026-06-24,6,981,21.2,Rejected,False,0
+APP_1980,Software Engineer,Referral,Remote,2026-04-03,13,542,20.8,Offer,False,0
+APP_1981,Growth Manager,Cold Outreach,Remote,2026-06-23,34,229,27.6,Applied,False,0
+APP_1982,Software Engineer,LinkedIn,Remote,2026-05-22,9,1349,27.7,Rejected,False,0
+APP_1983,Founder's Office,LinkedIn,Hybrid,2026-06-27,13,1197,21.1,Interview,False,0
+APP_1984,Founder's Office,Cold Outreach,Remote,2026-05-28,30,257,11.4,Screened,False,0
+APP_1985,Founder's Office,Referral,On-site,2026-06-27,43,495,23.6,Interview,False,0
+APP_1986,Founder's Office,Naukri,On-site,2026-04-22,25,866,,Screened,True,0
+APP_1987,Founder's Office,Referral,Hybrid,2026-06-10,25,370,23.2,Applied,False,0
+APP_1988,Founder's Office,LinkedIn,On-site,2026-04-29,30,1347,26.0,Applied,False,0
+APP_1989,Growth Manager,Cold Outreach,Hybrid,2026-02-28,28,345,14.4,Interview,False,0
+APP_1990,Product Analyst,Cold Outreach,Hybrid,2026-02-12,27,305,19.9,Rejected,False,0
+APP_1991,Software Engineer,Naukri,Remote,2026-01-12,31,806,15.5,Interview,False,0
+APP_1992,Founder's Office,LinkedIn,Hybrid,2026-02-09,21,1139,15.6,Rejected,False,0
+APP_1993,Growth Manager,Naukri,Hybrid,2026-04-28,35,869,12.8,Screened,False,0
+APP_1994,Growth Manager,Referral,On-site,2026-01-20,38,513,22.8,Screened,False,0
+APP_1995,Growth Manager,LinkedIn,Hybrid,2026-06-15,16,1349,26.6,Applied,False,0
+APP_1996,Product Analyst,Job Board,On-site,2026-05-11,16,1592,26.7,Applied,False,0
+APP_1997,Software Engineer,LinkedIn,Hybrid,2026-06-05,37,1167,9.8,Screened,False,0
+APP_1998,Product Analyst,Job Board,Remote,2026-03-31,32,1637,25.2,Hired,False,1
+APP_1999,HR / Talent Lead,Referral,On-site,2026-04-04,30,348,22.2,Rejected,False,0
